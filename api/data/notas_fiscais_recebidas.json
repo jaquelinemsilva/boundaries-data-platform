@@ -1,0 +1,1072 @@
+[
+  {
+    "ide": {
+      "dEmi": "26/07/2026",
+      "nNF": "R000001",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000015,
+        "cProd": "BDY-004",
+        "xProd": "Sun Rush",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 174.3,
+        "vProd": 174.3
+      },
+      {
+        "nCodProd": 3908000008,
+        "cProd": "HAR-004",
+        "xProd": "Deep Recovery",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 174.3,
+        "vProd": 174.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000001,
+      "nIdPedidoOrigem": 4111000726,
+      "ciclo_consignado": 1
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "10/09/2026",
+      "nNF": "R000002",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000011,
+        "cProd": "HAR-007",
+        "xProd": "Air Leave",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      },
+      {
+        "nCodProd": 3908000009,
+        "cProd": "HAR-005",
+        "xProd": "Golden Drops",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 160.3
+      },
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      },
+      {
+        "nCodProd": 3908000016,
+        "cProd": "BDY-005",
+        "xProd": "Rescue Balm",
+        "qCom": 4,
+        "CFOP": "2.918",
+        "vUnCom": 146.3,
+        "vProd": 585.2
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000002,
+      "nIdPedidoOrigem": 4111000728,
+      "ciclo_consignado": 2
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "26/11/2024",
+      "nNF": "R000003",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000014,
+        "cProd": "BDY-003",
+        "xProd": "Golden Hour",
+        "qCom": 3,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 480.9
+      },
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 264.6
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000003,
+      "nIdPedidoOrigem": 4111000730,
+      "ciclo_consignado": 3
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "01/03/2026",
+      "nNF": "R000004",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000014,
+        "cProd": "BDY-003",
+        "xProd": "Golden Hour",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 160.3
+      },
+      {
+        "nCodProd": 3908000003,
+        "cProd": "SKN-003",
+        "xProd": "Milky Reset",
+        "qCom": 3,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 417.9
+      },
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 264.6
+      },
+      {
+        "nCodProd": 3908000012,
+        "cProd": "BDY-001",
+        "xProd": "Velvet Skin",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 153.3,
+        "vProd": 153.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000004,
+      "nIdPedidoOrigem": 4111000732,
+      "ciclo_consignado": 4
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "23/04/2026",
+      "nNF": "R000005",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000005,
+        "cProd": "HAR-001",
+        "xProd": "Volume Ritual",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 125.3,
+        "vProd": 125.3
+      },
+      {
+        "nCodProd": 3908000015,
+        "cProd": "BDY-004",
+        "xProd": "Sun Rush",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 174.3,
+        "vProd": 348.6
+      },
+      {
+        "nCodProd": 3908000003,
+        "cProd": "SKN-003",
+        "xProd": "Milky Reset",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 139.3
+      },
+      {
+        "nCodProd": 3908000012,
+        "cProd": "BDY-001",
+        "xProd": "Velvet Skin",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 153.3,
+        "vProd": 153.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000005,
+      "nIdPedidoOrigem": 4111000734,
+      "ciclo_consignado": 5
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "27/11/2025",
+      "nNF": "R000006",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000011,
+        "cProd": "HAR-007",
+        "xProd": "Air Leave",
+        "qCom": 3,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 396.9
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000006,
+      "nIdPedidoOrigem": 4111000736,
+      "ciclo_consignado": 6
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "23/07/2025",
+      "nNF": "R000007",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000015,
+        "cProd": "BDY-004",
+        "xProd": "Sun Rush",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 174.3,
+        "vProd": 174.3
+      },
+      {
+        "nCodProd": 3908000007,
+        "cProd": "HAR-003",
+        "xProd": "Silk Seal",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 264.6
+      },
+      {
+        "nCodProd": 3908000013,
+        "cProd": "BDY-002",
+        "xProd": "Body Polish",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 278.6
+      },
+      {
+        "nCodProd": 3908000014,
+        "cProd": "BDY-003",
+        "xProd": "Golden Hour",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 160.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000007,
+      "nIdPedidoOrigem": 4111000738,
+      "ciclo_consignado": 7
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "19/05/2025",
+      "nNF": "R000008",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000016,
+        "cProd": "BDY-005",
+        "xProd": "Rescue Balm",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 146.3,
+        "vProd": 146.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000008,
+      "nIdPedidoOrigem": 4111000740,
+      "ciclo_consignado": 8
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "03/12/2025",
+      "nNF": "R000009",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 264.6
+      },
+      {
+        "nCodProd": 3908000013,
+        "cProd": "BDY-002",
+        "xProd": "Body Polish",
+        "qCom": 4,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 557.2
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000009,
+      "nIdPedidoOrigem": 4111000742,
+      "ciclo_consignado": 9
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "20/02/2026",
+      "nNF": "R000010",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000001,
+        "cProd": "SKN-001",
+        "xProd": "Barrier Cloud",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 209.3,
+        "vProd": 418.6
+      },
+      {
+        "nCodProd": 3908000003,
+        "cProd": "SKN-003",
+        "xProd": "Milky Reset",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 139.3
+      },
+      {
+        "nCodProd": 3908000007,
+        "cProd": "HAR-003",
+        "xProd": "Silk Seal",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000010,
+      "nIdPedidoOrigem": 4111000744,
+      "ciclo_consignado": 10
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "05/05/2025",
+      "nNF": "R000011",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000012,
+        "cProd": "BDY-001",
+        "xProd": "Velvet Skin",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 153.3,
+        "vProd": 153.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000011,
+      "nIdPedidoOrigem": 4111000746,
+      "ciclo_consignado": 11
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "17/09/2025",
+      "nNF": "R000012",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000002,
+        "cProd": "SKN-002",
+        "xProd": "Glass Drop",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 195.3,
+        "vProd": 195.3
+      },
+      {
+        "nCodProd": 3908000001,
+        "cProd": "SKN-001",
+        "xProd": "Barrier Cloud",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 209.3,
+        "vProd": 209.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000012,
+      "nIdPedidoOrigem": 4111000748,
+      "ciclo_consignado": 12
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "11/06/2025",
+      "nNF": "R000013",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000016,
+        "cProd": "BDY-005",
+        "xProd": "Rescue Balm",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 146.3,
+        "vProd": 292.6
+      },
+      {
+        "nCodProd": 3908000012,
+        "cProd": "BDY-001",
+        "xProd": "Velvet Skin",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 153.3,
+        "vProd": 153.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000013,
+      "nIdPedidoOrigem": 4111000750,
+      "ciclo_consignado": 13
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "30/12/2024",
+      "nNF": "R000014",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000005,
+        "cProd": "HAR-001",
+        "xProd": "Volume Ritual",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 125.3,
+        "vProd": 250.6
+      },
+      {
+        "nCodProd": 3908000014,
+        "cProd": "BDY-003",
+        "xProd": "Golden Hour",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 320.6
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000014,
+      "nIdPedidoOrigem": 4111000752,
+      "ciclo_consignado": 14
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "30/10/2024",
+      "nNF": "R000015",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000011,
+        "cProd": "HAR-007",
+        "xProd": "Air Leave",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      },
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 264.6
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000015,
+      "nIdPedidoOrigem": 4111000754,
+      "ciclo_consignado": 15
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "09/08/2024",
+      "nNF": "R000016",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000016,
+      "nIdPedidoOrigem": 4111000756,
+      "ciclo_consignado": 16
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "11/03/2025",
+      "nNF": "R000017",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000005,
+        "cProd": "HAR-001",
+        "xProd": "Volume Ritual",
+        "qCom": 3,
+        "CFOP": "2.918",
+        "vUnCom": 125.3,
+        "vProd": 375.9
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000017,
+      "nIdPedidoOrigem": 4111000758,
+      "ciclo_consignado": 17
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "23/08/2026",
+      "nNF": "R000018",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000014,
+        "cProd": "BDY-003",
+        "xProd": "Golden Hour",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 320.6
+      },
+      {
+        "nCodProd": 3908000008,
+        "cProd": "HAR-004",
+        "xProd": "Deep Recovery",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 174.3,
+        "vProd": 174.3
+      },
+      {
+        "nCodProd": 3908000002,
+        "cProd": "SKN-002",
+        "xProd": "Glass Drop",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 195.3,
+        "vProd": 195.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000018,
+      "nIdPedidoOrigem": 4111000760,
+      "ciclo_consignado": 18
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "08/08/2025",
+      "nNF": "R000019",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 264.6
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000019,
+      "nIdPedidoOrigem": 4111000762,
+      "ciclo_consignado": 19
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "06/05/2026",
+      "nNF": "R000020",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000015,
+        "cProd": "BDY-004",
+        "xProd": "Sun Rush",
+        "qCom": 5,
+        "CFOP": "2.918",
+        "vUnCom": 174.3,
+        "vProd": 871.5
+      },
+      {
+        "nCodProd": 3908000001,
+        "cProd": "SKN-001",
+        "xProd": "Barrier Cloud",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 209.3,
+        "vProd": 209.3
+      },
+      {
+        "nCodProd": 3908000013,
+        "cProd": "BDY-002",
+        "xProd": "Body Polish",
+        "qCom": 3,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 417.9
+      },
+      {
+        "nCodProd": 3908000011,
+        "cProd": "HAR-007",
+        "xProd": "Air Leave",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000020,
+      "nIdPedidoOrigem": 4111000764,
+      "ciclo_consignado": 20
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "26/02/2024",
+      "nNF": "R000021",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000001,
+        "cProd": "SKN-001",
+        "xProd": "Barrier Cloud",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 209.3,
+        "vProd": 209.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000021,
+      "nIdPedidoOrigem": 4111000766,
+      "ciclo_consignado": 21
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "25/10/2024",
+      "nNF": "R000022",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000006,
+        "cProd": "HAR-002",
+        "xProd": "Hydra Wash",
+        "qCom": 3,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 396.9
+      },
+      {
+        "nCodProd": 3908000005,
+        "cProd": "HAR-001",
+        "xProd": "Volume Ritual",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 125.3,
+        "vProd": 250.6
+      },
+      {
+        "nCodProd": 3908000009,
+        "cProd": "HAR-005",
+        "xProd": "Golden Drops",
+        "qCom": 2,
+        "CFOP": "2.918",
+        "vUnCom": 160.3,
+        "vProd": 320.6
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000022,
+      "nIdPedidoOrigem": 4111000768,
+      "ciclo_consignado": 22
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "26/11/2025",
+      "nNF": "R000023",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000005,
+        "cProd": "HAR-001",
+        "xProd": "Volume Ritual",
+        "qCom": 5,
+        "CFOP": "2.918",
+        "vUnCom": 125.3,
+        "vProd": 626.5
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000023,
+      "nIdPedidoOrigem": 4111000770,
+      "ciclo_consignado": 23
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "25/07/2024",
+      "nNF": "R000024",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000004,
+        "cProd": "SKN-004",
+        "xProd": "Soft Foam",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 153.3,
+        "vProd": 153.3
+      },
+      {
+        "nCodProd": 3908000013,
+        "cProd": "BDY-002",
+        "xProd": "Body Polish",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 139.3,
+        "vProd": 139.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000024,
+      "nIdPedidoOrigem": 4111000772,
+      "ciclo_consignado": 24
+    }
+  },
+  {
+    "ide": {
+      "dEmi": "17/03/2025",
+      "nNF": "R000025",
+      "serie": "001",
+      "tpNF": "0"
+    },
+    "emitente": {
+      "codigo_cliente": 4017900014,
+      "razao_social": "KottaLab LTDA"
+    },
+    "destinatario": {
+      "codigo_empresa": 3749000001,
+      "razao_social": "Boundaries LTDA"
+    },
+    "det": [
+      {
+        "nCodProd": 3908000007,
+        "cProd": "HAR-003",
+        "xProd": "Silk Seal",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 132.3,
+        "vProd": 132.3
+      },
+      {
+        "nCodProd": 3908000002,
+        "cProd": "SKN-002",
+        "xProd": "Glass Drop",
+        "qCom": 1,
+        "CFOP": "2.918",
+        "vUnCom": 195.3,
+        "vProd": 195.3
+      }
+    ],
+    "compl": {
+      "nIdNFRecebida": 5113000025,
+      "nIdPedidoOrigem": 4111000774,
+      "ciclo_consignado": 25
+    }
+  }
+]

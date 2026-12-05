@@ -1,0 +1,114 @@
+[
+  {
+    "codigo_tabela_preco": 2,
+    "nome": "TABELA ECOMMERCE",
+    "canal": "ECOMMERCE",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 1.0
+  },
+  {
+    "codigo_tabela_preco": 102,
+    "nome": "TABELA ECOMMERCE 2025+",
+    "canal": "ECOMMERCE",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 1.0
+  },
+  {
+    "codigo_tabela_preco": 3,
+    "nome": "TABELA TIKTOK",
+    "canal": "TIKTOK",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 1.0
+  },
+  {
+    "codigo_tabela_preco": 103,
+    "nome": "TABELA TIKTOK 2025+",
+    "canal": "TIKTOK",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 1.0
+  },
+  {
+    "codigo_tabela_preco": 11,
+    "nome": "TABELA PERFUMARIA",
+    "canal": "PERFUMARIA",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 0.72
+  },
+  {
+    "codigo_tabela_preco": 111,
+    "nome": "TABELA PERFUMARIA 2025+",
+    "canal": "PERFUMARIA",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 0.72
+  },
+  {
+    "codigo_tabela_preco": 12,
+    "nome": "TABELA SALAO",
+    "canal": "SALAO",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 0.76
+  },
+  {
+    "codigo_tabela_preco": 112,
+    "nome": "TABELA SALAO 2025+",
+    "canal": "SALAO",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 0.76
+  },
+  {
+    "codigo_tabela_preco": 13,
+    "nome": "TABELA DISTRIBUIDOR",
+    "canal": "DISTRIBUIDOR",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 0.6
+  },
+  {
+    "codigo_tabela_preco": 113,
+    "nome": "TABELA DISTRIBUIDOR 2025+",
+    "canal": "DISTRIBUIDOR",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 0.588
+  },
+  {
+    "codigo_tabela_preco": 14,
+    "nome": "TABELA VAREJO",
+    "canal": "VAREJO",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 0.68
+  },
+  {
+    "codigo_tabela_preco": 114,
+    "nome": "TABELA VAREJO 2025+",
+    "canal": "VAREJO",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 0.6664
+  },
+  {
+    "codigo_tabela_preco": 15,
+    "nome": "TABELA CONSIGNADO",
+    "canal": "CONSIGNADO",
+    "vigencia_inicio": "01/01/2024",
+    "vigencia_fim": "31/12/2024",
+    "multiplicador_referencia": 0.7
+  },
+  {
+    "codigo_tabela_preco": 115,
+    "nome": "TABELA CONSIGNADO 2025+",
+    "canal": "CONSIGNADO",
+    "vigencia_inicio": "01/01/2025",
+    "vigencia_fim": "",
+    "multiplicador_referencia": 0.7
+  }
+]

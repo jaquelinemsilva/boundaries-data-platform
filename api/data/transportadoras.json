@@ -1,0 +1,46 @@
+[
+  {
+    "codigo_transportadora": 4064001001,
+    "razao_social": "Empresa Brasileira de Correios e Telégrafos",
+    "nome_fantasia": "Correios",
+    "servicos": [
+      "PAC",
+      "SEDEX"
+    ]
+  },
+  {
+    "codigo_transportadora": 4064001002,
+    "razao_social": "Jadlog Logística S.A.",
+    "nome_fantasia": "Jadlog",
+    "servicos": [
+      "Package",
+      "Pickup"
+    ]
+  },
+  {
+    "codigo_transportadora": 4064001003,
+    "razao_social": "Loggi Tecnologia Ltda.",
+    "nome_fantasia": "Loggi",
+    "servicos": [
+      "Expresso",
+      "Padrão"
+    ]
+  },
+  {
+    "codigo_transportadora": 4064001004,
+    "razao_social": "Total Express Ltda.",
+    "nome_fantasia": "Total Express",
+    "servicos": [
+      "Standard"
+    ]
+  },
+  {
+    "codigo_transportadora": 4064001005,
+    "razao_social": "Azul Cargo Express",
+    "nome_fantasia": "Azul Cargo",
+    "servicos": [
+      "E-commerce",
+      "Expresso"
+    ]
+  }
+]

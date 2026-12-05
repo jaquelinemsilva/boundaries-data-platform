@@ -1,0 +1,42 @@
+[
+  {
+    "codigo_projeto": 4039000001,
+    "nome": "ECOMMERCE",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000002,
+    "nome": "TIKTOK",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000003,
+    "nome": "MARKETING",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000004,
+    "nome": "PERFUMARIA",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000005,
+    "nome": "SALAO",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000006,
+    "nome": "DISTRIBUIDOR",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000007,
+    "nome": "VAREJO",
+    "ativo": "S"
+  },
+  {
+    "codigo_projeto": 4039000008,
+    "nome": "CONSIGNADO",
+    "ativo": "S"
+  }
+]

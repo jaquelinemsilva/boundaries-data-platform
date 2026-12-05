@@ -1,0 +1,44 @@
+[
+  {
+    "codigo": "THON15",
+    "percentual": 15,
+    "tipo": "INFLUENCIADOR"
+  },
+  {
+    "codigo": "ANNY20",
+    "percentual": 20,
+    "tipo": "INFLUENCIADOR"
+  },
+  {
+    "codigo": "CLAY10",
+    "percentual": 10,
+    "tipo": "INFLUENCIADOR"
+  },
+  {
+    "codigo": "MARI15",
+    "percentual": 15,
+    "tipo": "INFLUENCIADOR"
+  },
+  {
+    "codigo": "CELEBRE10",
+    "percentual": 10,
+    "tipo": "PRIMEIRA_COMPRA",
+    "vigencia_fim": "30/06/2025"
+  },
+  {
+    "codigo": "CELEBRE15",
+    "percentual": 15,
+    "tipo": "PRIMEIRA_COMPRA",
+    "vigencia_inicio": "01/07/2025"
+  },
+  {
+    "codigo": "VIP20",
+    "percentual": 20,
+    "tipo": "COMUNIDADE"
+  },
+  {
+    "codigo": "TIME35",
+    "percentual": 35,
+    "tipo": "FUNCIONARIO"
+  }
+]

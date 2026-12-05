@@ -1,0 +1,18 @@
+{
+  "periodo": "01/01/2024 a 30/09/2026",
+  "pedidos_total": 1041,
+  "pedidos_por_projeto": {
+    "ECOMMERCE": 437,
+    "SEM_PROJETO": 1,
+    "TIKTOK": 118,
+    "PERFUMARIA": 60,
+    "SALAO": 45,
+    "DISTRIBUIDOR": 65,
+    "VAREJO": 55,
+    "CONSIGNADO": 50,
+    "MARKETING": 210
+  },
+  "notas_emitidas": 1041,
+  "notas_recebidas": 25,
+  "reembolsos": 39
+}

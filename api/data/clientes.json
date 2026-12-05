@@ -1,0 +1,6748 @@
+[
+  {
+    "codigo_cliente": 4017000001,
+    "tipo": "PF",
+    "razao_social": "Thiago Alves Fernandes",
+    "nome_fantasia": "Thiago Alves Fernandes",
+    "cnpj_cpf": "999.001.007-13",
+    "email": "cliente001@example.com",
+    "telefone": "11 910000000",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "20",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000002,
+    "tipo": "PF",
+    "razao_social": "Rafael Rocha Araújo",
+    "nome_fantasia": "Rafael Rocha Araújo",
+    "cnpj_cpf": "999.002.014-26",
+    "email": "cliente002@example.com",
+    "telefone": "11 910007919",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "57",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000003,
+    "tipo": "PF",
+    "razao_social": "Ana Martins Rodrigues",
+    "nome_fantasia": "Ana Martins Rodrigues",
+    "cnpj_cpf": "999.003.021-39",
+    "email": "cliente003@example.com",
+    "telefone": "11 910015838",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "94",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000004,
+    "tipo": "PF",
+    "razao_social": "Bianca Souza Silva",
+    "nome_fantasia": "Bianca Souza Silva",
+    "cnpj_cpf": "999.004.028-52",
+    "email": "cliente004@example.com",
+    "telefone": "11 910023757",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "131",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000005,
+    "tipo": "PF",
+    "razao_social": "Isabela Oliveira Santos",
+    "nome_fantasia": "Isabela Oliveira Santos",
+    "cnpj_cpf": "999.005.035-65",
+    "email": "cliente005@example.com",
+    "telefone": "11 910031676",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "168",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000006,
+    "tipo": "PF",
+    "razao_social": "Renata Araújo Rocha",
+    "nome_fantasia": "Renata Araújo Rocha",
+    "cnpj_cpf": "999.006.042-78",
+    "email": "cliente006@example.com",
+    "telefone": "11 910039595",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "205",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000007,
+    "tipo": "PF",
+    "razao_social": "Daniel Carvalho Carvalho",
+    "nome_fantasia": "Daniel Carvalho Carvalho",
+    "cnpj_cpf": "999.007.049-91",
+    "email": "cliente007@example.com",
+    "telefone": "11 910047514",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "242",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000008,
+    "tipo": "PF",
+    "razao_social": "Marina Monteiro Almeida",
+    "nome_fantasia": "Marina Monteiro Almeida",
+    "cnpj_cpf": "999.008.056-04",
+    "email": "cliente008@example.com",
+    "telefone": "11 910055433",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "279",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000009,
+    "tipo": "PF",
+    "razao_social": "Lucas Nascimento Pereira",
+    "nome_fantasia": "Lucas Nascimento Pereira",
+    "cnpj_cpf": "999.009.063-17",
+    "email": "cliente009@example.com",
+    "telefone": "11 910063352",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "316",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000010,
+    "tipo": "PF",
+    "razao_social": "Marina Almeida Nascimento",
+    "nome_fantasia": "Marina Almeida Nascimento",
+    "cnpj_cpf": "999.010.070-30",
+    "email": "cliente010@example.com",
+    "telefone": "11 910071271",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "353",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000011,
+    "tipo": "PF",
+    "razao_social": "Thiago Gomes Martins",
+    "nome_fantasia": "Thiago Gomes Martins",
+    "cnpj_cpf": "999.011.077-43",
+    "email": "cliente011@example.com",
+    "telefone": "11 910079190",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "390",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000012,
+    "tipo": "PF",
+    "razao_social": "Natália Oliveira Pereira",
+    "nome_fantasia": "Natália Oliveira Pereira",
+    "cnpj_cpf": "999.012.084-56",
+    "email": "cliente012@example.com",
+    "telefone": "11 910087109",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "427",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000013,
+    "tipo": "PF",
+    "razao_social": "Marina Alves Santos",
+    "nome_fantasia": "Marina Alves Santos",
+    "cnpj_cpf": "999.013.091-69",
+    "email": "cliente013@example.com",
+    "telefone": "11 910095028",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "464",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000014,
+    "tipo": "PF",
+    "razao_social": "Gabriel Rocha Pereira",
+    "nome_fantasia": "Gabriel Rocha Pereira",
+    "cnpj_cpf": "999.014.098-82",
+    "email": "cliente014@example.com",
+    "telefone": "11 910102947",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "501",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000015,
+    "tipo": "PF",
+    "razao_social": "Luiza Martins Lima",
+    "nome_fantasia": "Luiza Martins Lima",
+    "cnpj_cpf": "999.015.105-95",
+    "email": "cliente015@example.com",
+    "telefone": "11 910110866",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "538",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000016,
+    "tipo": "PF",
+    "razao_social": "Patrícia Mendes Alves",
+    "nome_fantasia": "Patrícia Mendes Alves",
+    "cnpj_cpf": "999.016.112-08",
+    "email": "cliente016@example.com",
+    "telefone": "11 910118785",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "575",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000017,
+    "tipo": "PF",
+    "razao_social": "Renata Carvalho Nascimento",
+    "nome_fantasia": "Renata Carvalho Nascimento",
+    "cnpj_cpf": "999.017.119-21",
+    "email": "cliente017@example.com",
+    "telefone": "11 910126704",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "612",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000018,
+    "tipo": "PF",
+    "razao_social": "Bianca Fernandes Carvalho",
+    "nome_fantasia": "Bianca Fernandes Carvalho",
+    "cnpj_cpf": "999.018.126-34",
+    "email": "cliente018@example.com",
+    "telefone": "11 910134623",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "649",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000019,
+    "tipo": "PF",
+    "razao_social": "Caio Ribeiro Rocha",
+    "nome_fantasia": "Caio Ribeiro Rocha",
+    "cnpj_cpf": "999.019.133-47",
+    "email": "cliente019@example.com",
+    "telefone": "11 910142542",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "686",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000020,
+    "tipo": "PF",
+    "razao_social": "Bruno Nascimento Almeida",
+    "nome_fantasia": "Bruno Nascimento Almeida",
+    "cnpj_cpf": "999.020.140-60",
+    "email": "cliente020@example.com",
+    "telefone": "11 910150461",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "723",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000021,
+    "tipo": "PF",
+    "razao_social": "Mateus Pereira Gomes",
+    "nome_fantasia": "Mateus Pereira Gomes",
+    "cnpj_cpf": "999.021.147-73",
+    "email": "cliente021@example.com",
+    "telefone": "11 910158380",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "760",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000022,
+    "tipo": "PF",
+    "razao_social": "Thiago Gomes Silva",
+    "nome_fantasia": "Thiago Gomes Silva",
+    "cnpj_cpf": "999.022.154-86",
+    "email": "cliente022@example.com",
+    "telefone": "11 910166299",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "797",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000023,
+    "tipo": "PF",
+    "razao_social": "Gustavo Martins Rocha",
+    "nome_fantasia": "Gustavo Martins Rocha",
+    "cnpj_cpf": "999.023.161-99",
+    "email": "cliente023@example.com",
+    "telefone": "11 910174218",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "834",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000024,
+    "tipo": "PF",
+    "razao_social": "Luiza Nascimento Pereira",
+    "nome_fantasia": "Luiza Nascimento Pereira",
+    "cnpj_cpf": "999.024.168-12",
+    "email": "cliente024@example.com",
+    "telefone": "11 910182137",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "871",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000025,
+    "tipo": "PF",
+    "razao_social": "Gabriel Lima Gomes",
+    "nome_fantasia": "Gabriel Lima Gomes",
+    "cnpj_cpf": "999.025.175-25",
+    "email": "cliente025@example.com",
+    "telefone": "11 910190056",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "908",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000026,
+    "tipo": "PF",
+    "razao_social": "Luiza Martins Santos",
+    "nome_fantasia": "Luiza Martins Santos",
+    "cnpj_cpf": "999.026.182-38",
+    "email": "cliente026@example.com",
+    "telefone": "11 910197975",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "945",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000027,
+    "tipo": "PF",
+    "razao_social": "Isabela Pereira Araújo",
+    "nome_fantasia": "Isabela Pereira Araújo",
+    "cnpj_cpf": "999.027.189-51",
+    "email": "cliente027@example.com",
+    "telefone": "11 910205894",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "982",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000028,
+    "tipo": "PF",
+    "razao_social": "Natália Monteiro Costa",
+    "nome_fantasia": "Natália Monteiro Costa",
+    "cnpj_cpf": "999.028.196-64",
+    "email": "cliente028@example.com",
+    "telefone": "11 910213813",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1019",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000029,
+    "tipo": "PF",
+    "razao_social": "Mateus Nascimento Lima",
+    "nome_fantasia": "Mateus Nascimento Lima",
+    "cnpj_cpf": "999.029.203-77",
+    "email": "cliente029@example.com",
+    "telefone": "11 910221732",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1056",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000030,
+    "tipo": "PF",
+    "razao_social": "Bianca Lima Mendes",
+    "nome_fantasia": "Bianca Lima Mendes",
+    "cnpj_cpf": "999.030.210-90",
+    "email": "cliente030@example.com",
+    "telefone": "11 910229651",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1093",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000031,
+    "tipo": "PF",
+    "razao_social": "Marina Souza Carvalho",
+    "nome_fantasia": "Marina Souza Carvalho",
+    "cnpj_cpf": "999.031.217-03",
+    "email": "cliente031@example.com",
+    "telefone": "11 910237570",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1130",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000032,
+    "tipo": "PF",
+    "razao_social": "Paula Araújo Mendes",
+    "nome_fantasia": "Paula Araújo Mendes",
+    "cnpj_cpf": "999.032.224-16",
+    "email": "cliente032@example.com",
+    "telefone": "11 910245489",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1167",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000033,
+    "tipo": "PF",
+    "razao_social": "Patrícia Araújo Lima",
+    "nome_fantasia": "Patrícia Araújo Lima",
+    "cnpj_cpf": "999.033.231-29",
+    "email": "cliente033@example.com",
+    "telefone": "11 910253408",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1204",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000034,
+    "tipo": "PF",
+    "razao_social": "Natália Nascimento Rocha",
+    "nome_fantasia": "Natália Nascimento Rocha",
+    "cnpj_cpf": "999.034.238-42",
+    "email": "cliente034@example.com",
+    "telefone": "11 910261327",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1241",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000035,
+    "tipo": "PF",
+    "razao_social": "Patrícia Fernandes Silva",
+    "nome_fantasia": "Patrícia Fernandes Silva",
+    "cnpj_cpf": "999.035.245-55",
+    "email": "cliente035@example.com",
+    "telefone": "11 910269246",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1278",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000036,
+    "tipo": "PF",
+    "razao_social": "Thiago Carvalho Martins",
+    "nome_fantasia": "Thiago Carvalho Martins",
+    "cnpj_cpf": "999.036.252-68",
+    "email": "cliente036@example.com",
+    "telefone": "11 910277165",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1315",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000037,
+    "tipo": "PF",
+    "razao_social": "Gabriela Costa Silva",
+    "nome_fantasia": "Gabriela Costa Silva",
+    "cnpj_cpf": "999.037.259-81",
+    "email": "cliente037@example.com",
+    "telefone": "11 910285084",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1352",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000038,
+    "tipo": "PF",
+    "razao_social": "Felipe Rocha Oliveira",
+    "nome_fantasia": "Felipe Rocha Oliveira",
+    "cnpj_cpf": "999.038.266-94",
+    "email": "cliente038@example.com",
+    "telefone": "11 910293003",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1389",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000039,
+    "tipo": "PF",
+    "razao_social": "Daniel Silva Carvalho",
+    "nome_fantasia": "Daniel Silva Carvalho",
+    "cnpj_cpf": "999.039.273-07",
+    "email": "cliente039@example.com",
+    "telefone": "11 910300922",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1426",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000040,
+    "tipo": "PF",
+    "razao_social": "Gabriela Souza Santos",
+    "nome_fantasia": "Gabriela Souza Santos",
+    "cnpj_cpf": "999.040.280-20",
+    "email": "cliente040@example.com",
+    "telefone": "11 910308841",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1463",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000041,
+    "tipo": "PF",
+    "razao_social": "Lucas Alves Carvalho",
+    "nome_fantasia": "Lucas Alves Carvalho",
+    "cnpj_cpf": "999.041.287-33",
+    "email": "cliente041@example.com",
+    "telefone": "11 910316760",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1500",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000042,
+    "tipo": "PF",
+    "razao_social": "Renata Mendes Monteiro",
+    "nome_fantasia": "Renata Mendes Monteiro",
+    "cnpj_cpf": "999.042.294-46",
+    "email": "cliente042@example.com",
+    "telefone": "11 910324679",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1537",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000043,
+    "tipo": "PF",
+    "razao_social": "Camila Fernandes Costa",
+    "nome_fantasia": "Camila Fernandes Costa",
+    "cnpj_cpf": "999.043.301-59",
+    "email": "cliente043@example.com",
+    "telefone": "11 910332598",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1574",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000044,
+    "tipo": "PF",
+    "razao_social": "Thiago Araújo Fernandes",
+    "nome_fantasia": "Thiago Araújo Fernandes",
+    "cnpj_cpf": "999.044.308-72",
+    "email": "cliente044@example.com",
+    "telefone": "11 910340517",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1611",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000045,
+    "tipo": "PF",
+    "razao_social": "Paula Santos Ribeiro",
+    "nome_fantasia": "Paula Santos Ribeiro",
+    "cnpj_cpf": "999.045.315-85",
+    "email": "cliente045@example.com",
+    "telefone": "11 910348436",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1648",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000046,
+    "tipo": "PF",
+    "razao_social": "Daniel Gomes Oliveira",
+    "nome_fantasia": "Daniel Gomes Oliveira",
+    "cnpj_cpf": "999.046.322-98",
+    "email": "cliente046@example.com",
+    "telefone": "11 910356355",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1685",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000047,
+    "tipo": "PF",
+    "razao_social": "Isabela Mendes Monteiro",
+    "nome_fantasia": "Isabela Mendes Monteiro",
+    "cnpj_cpf": "999.047.329-11",
+    "email": "cliente047@example.com",
+    "telefone": "11 910364274",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1722",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000048,
+    "tipo": "PF",
+    "razao_social": "Ana Rodrigues Martins",
+    "nome_fantasia": "Ana Rodrigues Martins",
+    "cnpj_cpf": "999.048.336-24",
+    "email": "cliente048@example.com",
+    "telefone": "11 910372193",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1759",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000049,
+    "tipo": "PF",
+    "razao_social": "Thiago Mendes Silva",
+    "nome_fantasia": "Thiago Mendes Silva",
+    "cnpj_cpf": "999.049.343-37",
+    "email": "cliente049@example.com",
+    "telefone": "11 910380112",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1796",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000050,
+    "tipo": "PF",
+    "razao_social": "Caio Souza Santos",
+    "nome_fantasia": "Caio Souza Santos",
+    "cnpj_cpf": "999.050.350-50",
+    "email": "cliente050@example.com",
+    "telefone": "11 910388031",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "33",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000051,
+    "tipo": "PF",
+    "razao_social": "Patrícia Carvalho Silva",
+    "nome_fantasia": "Patrícia Carvalho Silva",
+    "cnpj_cpf": "999.051.357-63",
+    "email": "cliente051@example.com",
+    "telefone": "11 910395950",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "70",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000052,
+    "tipo": "PF",
+    "razao_social": "Camila Pereira Carvalho",
+    "nome_fantasia": "Camila Pereira Carvalho",
+    "cnpj_cpf": "999.052.364-76",
+    "email": "cliente052@example.com",
+    "telefone": "11 910403869",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "107",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000053,
+    "tipo": "PF",
+    "razao_social": "Natália Fernandes Rodrigues",
+    "nome_fantasia": "Natália Fernandes Rodrigues",
+    "cnpj_cpf": "999.053.371-89",
+    "email": "cliente053@example.com",
+    "telefone": "11 910411788",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "144",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000054,
+    "tipo": "PF",
+    "razao_social": "Lucas Santos Ribeiro",
+    "nome_fantasia": "Lucas Santos Ribeiro",
+    "cnpj_cpf": "999.054.378-02",
+    "email": "cliente054@example.com",
+    "telefone": "11 910419707",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "181",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000055,
+    "tipo": "PF",
+    "razao_social": "Camila Nascimento Ribeiro",
+    "nome_fantasia": "Camila Nascimento Ribeiro",
+    "cnpj_cpf": "999.055.385-15",
+    "email": "cliente055@example.com",
+    "telefone": "11 910427626",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "218",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000056,
+    "tipo": "PF",
+    "razao_social": "Gabriel Oliveira Gomes",
+    "nome_fantasia": "Gabriel Oliveira Gomes",
+    "cnpj_cpf": "999.056.392-28",
+    "email": "cliente056@example.com",
+    "telefone": "11 910435545",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "255",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000057,
+    "tipo": "PF",
+    "razao_social": "Marina Martins Almeida",
+    "nome_fantasia": "Marina Martins Almeida",
+    "cnpj_cpf": "999.057.399-41",
+    "email": "cliente057@example.com",
+    "telefone": "11 910443464",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "292",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000058,
+    "tipo": "PF",
+    "razao_social": "Bruno Lima Rodrigues",
+    "nome_fantasia": "Bruno Lima Rodrigues",
+    "cnpj_cpf": "999.058.406-54",
+    "email": "cliente058@example.com",
+    "telefone": "11 910451383",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "329",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000059,
+    "tipo": "PF",
+    "razao_social": "Renata Souza Rocha",
+    "nome_fantasia": "Renata Souza Rocha",
+    "cnpj_cpf": "999.059.413-67",
+    "email": "cliente059@example.com",
+    "telefone": "11 910459302",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "366",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000060,
+    "tipo": "PF",
+    "razao_social": "Gabriel Mendes Oliveira",
+    "nome_fantasia": "Gabriel Mendes Oliveira",
+    "cnpj_cpf": "999.060.420-80",
+    "email": "cliente060@example.com",
+    "telefone": "11 910467221",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "403",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000061,
+    "tipo": "PF",
+    "razao_social": "Gabriel Gomes Ribeiro",
+    "nome_fantasia": "Gabriel Gomes Ribeiro",
+    "cnpj_cpf": "999.061.427-93",
+    "email": "cliente061@example.com",
+    "telefone": "11 910475140",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "440",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000062,
+    "tipo": "PF",
+    "razao_social": "Carolina Oliveira Rocha",
+    "nome_fantasia": "Carolina Oliveira Rocha",
+    "cnpj_cpf": "999.062.434-06",
+    "email": "cliente062@example.com",
+    "telefone": "11 910483059",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "477",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000063,
+    "tipo": "PF",
+    "razao_social": "Caio Lima Mendes",
+    "nome_fantasia": "Caio Lima Mendes",
+    "cnpj_cpf": "999.063.441-19",
+    "email": "cliente063@example.com",
+    "telefone": "11 910490978",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "514",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000064,
+    "tipo": "PF",
+    "razao_social": "Débora Oliveira Souza",
+    "nome_fantasia": "Débora Oliveira Souza",
+    "cnpj_cpf": "999.064.448-32",
+    "email": "cliente064@example.com",
+    "telefone": "11 910498897",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "551",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000065,
+    "tipo": "PF",
+    "razao_social": "Bianca Martins Alves",
+    "nome_fantasia": "Bianca Martins Alves",
+    "cnpj_cpf": "999.065.455-45",
+    "email": "cliente065@example.com",
+    "telefone": "11 910506816",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "588",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000066,
+    "tipo": "PF",
+    "razao_social": "Gustavo Lima Santos",
+    "nome_fantasia": "Gustavo Lima Santos",
+    "cnpj_cpf": "999.066.462-58",
+    "email": "cliente066@example.com",
+    "telefone": "11 910514735",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "625",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000067,
+    "tipo": "PF",
+    "razao_social": "Amanda Costa Fernandes",
+    "nome_fantasia": "Amanda Costa Fernandes",
+    "cnpj_cpf": "999.067.469-71",
+    "email": "cliente067@example.com",
+    "telefone": "11 910522654",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "662",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000068,
+    "tipo": "PF",
+    "razao_social": "Lucas Monteiro Carvalho",
+    "nome_fantasia": "Lucas Monteiro Carvalho",
+    "cnpj_cpf": "999.068.476-84",
+    "email": "cliente068@example.com",
+    "telefone": "11 910530573",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "699",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000069,
+    "tipo": "PF",
+    "razao_social": "Letícia Almeida Rodrigues",
+    "nome_fantasia": "Letícia Almeida Rodrigues",
+    "cnpj_cpf": "999.069.483-97",
+    "email": "cliente069@example.com",
+    "telefone": "11 910538492",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "736",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000070,
+    "tipo": "PF",
+    "razao_social": "Caio Mendes Fernandes",
+    "nome_fantasia": "Caio Mendes Fernandes",
+    "cnpj_cpf": "999.070.490-10",
+    "email": "cliente070@example.com",
+    "telefone": "11 910546411",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "773",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000071,
+    "tipo": "PF",
+    "razao_social": "Bruno Costa Oliveira",
+    "nome_fantasia": "Bruno Costa Oliveira",
+    "cnpj_cpf": "999.071.497-23",
+    "email": "cliente071@example.com",
+    "telefone": "11 910554330",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "810",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000072,
+    "tipo": "PF",
+    "razao_social": "Gustavo Almeida Araújo",
+    "nome_fantasia": "Gustavo Almeida Araújo",
+    "cnpj_cpf": "999.072.504-36",
+    "email": "cliente072@example.com",
+    "telefone": "11 910562249",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "847",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000073,
+    "tipo": "PF",
+    "razao_social": "Larissa Mendes Rodrigues",
+    "nome_fantasia": "Larissa Mendes Rodrigues",
+    "cnpj_cpf": "999.073.511-49",
+    "email": "cliente073@example.com",
+    "telefone": "11 910570168",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "884",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000074,
+    "tipo": "PF",
+    "razao_social": "Gabriela Fernandes Martins",
+    "nome_fantasia": "Gabriela Fernandes Martins",
+    "cnpj_cpf": "999.074.518-62",
+    "email": "cliente074@example.com",
+    "telefone": "11 910578087",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "921",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000075,
+    "tipo": "PF",
+    "razao_social": "Camila Martins Santos",
+    "nome_fantasia": "Camila Martins Santos",
+    "cnpj_cpf": "999.075.525-75",
+    "email": "cliente075@example.com",
+    "telefone": "11 910586006",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "958",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000076,
+    "tipo": "PF",
+    "razao_social": "Rafael Gomes Fernandes",
+    "nome_fantasia": "Rafael Gomes Fernandes",
+    "cnpj_cpf": "999.076.532-88",
+    "email": "cliente076@example.com",
+    "telefone": "11 910593925",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "995",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000077,
+    "tipo": "PF",
+    "razao_social": "Patrícia Nascimento Souza",
+    "nome_fantasia": "Patrícia Nascimento Souza",
+    "cnpj_cpf": "999.077.539-01",
+    "email": "cliente077@example.com",
+    "telefone": "11 910601844",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1032",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000078,
+    "tipo": "PF",
+    "razao_social": "Caio Fernandes Lima",
+    "nome_fantasia": "Caio Fernandes Lima",
+    "cnpj_cpf": "999.078.546-14",
+    "email": "cliente078@example.com",
+    "telefone": "11 910609763",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1069",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000079,
+    "tipo": "PF",
+    "razao_social": "Gabriel Almeida Ribeiro",
+    "nome_fantasia": "Gabriel Almeida Ribeiro",
+    "cnpj_cpf": "999.079.553-27",
+    "email": "cliente079@example.com",
+    "telefone": "11 910617682",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1106",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000080,
+    "tipo": "PF",
+    "razao_social": "Renata Almeida Pereira",
+    "nome_fantasia": "Renata Almeida Pereira",
+    "cnpj_cpf": "999.080.560-40",
+    "email": "cliente080@example.com",
+    "telefone": "11 910625601",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1143",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000081,
+    "tipo": "PF",
+    "razao_social": "Isabela Santos Nascimento",
+    "nome_fantasia": "Isabela Santos Nascimento",
+    "cnpj_cpf": "999.081.567-53",
+    "email": "cliente081@example.com",
+    "telefone": "11 910633520",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1180",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000082,
+    "tipo": "PF",
+    "razao_social": "Camila Mendes Araújo",
+    "nome_fantasia": "Camila Mendes Araújo",
+    "cnpj_cpf": "999.082.574-66",
+    "email": "cliente082@example.com",
+    "telefone": "11 910641439",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1217",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000083,
+    "tipo": "PF",
+    "razao_social": "Renata Gomes Araújo",
+    "nome_fantasia": "Renata Gomes Araújo",
+    "cnpj_cpf": "999.083.581-79",
+    "email": "cliente083@example.com",
+    "telefone": "11 910649358",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1254",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000084,
+    "tipo": "PF",
+    "razao_social": "Thiago Monteiro Oliveira",
+    "nome_fantasia": "Thiago Monteiro Oliveira",
+    "cnpj_cpf": "999.084.588-92",
+    "email": "cliente084@example.com",
+    "telefone": "11 910657277",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1291",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000085,
+    "tipo": "PF",
+    "razao_social": "Ana Almeida Gomes",
+    "nome_fantasia": "Ana Almeida Gomes",
+    "cnpj_cpf": "999.085.595-05",
+    "email": "cliente085@example.com",
+    "telefone": "11 910665196",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1328",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000086,
+    "tipo": "PF",
+    "razao_social": "Marina Costa Santos",
+    "nome_fantasia": "Marina Costa Santos",
+    "cnpj_cpf": "999.086.602-18",
+    "email": "cliente086@example.com",
+    "telefone": "11 910673115",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1365",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000087,
+    "tipo": "PF",
+    "razao_social": "Paula Costa Alves",
+    "nome_fantasia": "Paula Costa Alves",
+    "cnpj_cpf": "999.087.609-31",
+    "email": "cliente087@example.com",
+    "telefone": "11 910681034",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1402",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000088,
+    "tipo": "PF",
+    "razao_social": "Marina Silva Souza",
+    "nome_fantasia": "Marina Silva Souza",
+    "cnpj_cpf": "999.088.616-44",
+    "email": "cliente088@example.com",
+    "telefone": "11 910688953",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1439",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000089,
+    "tipo": "PF",
+    "razao_social": "Larissa Araújo Oliveira",
+    "nome_fantasia": "Larissa Araújo Oliveira",
+    "cnpj_cpf": "999.089.623-57",
+    "email": "cliente089@example.com",
+    "telefone": "11 910696872",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1476",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000090,
+    "tipo": "PF",
+    "razao_social": "Gabriel Gomes Pereira",
+    "nome_fantasia": "Gabriel Gomes Pereira",
+    "cnpj_cpf": "999.090.630-70",
+    "email": "cliente090@example.com",
+    "telefone": "11 910704791",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1513",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000091,
+    "tipo": "PF",
+    "razao_social": "Felipe Almeida Pereira",
+    "nome_fantasia": "Felipe Almeida Pereira",
+    "cnpj_cpf": "999.091.637-83",
+    "email": "cliente091@example.com",
+    "telefone": "11 910712710",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1550",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000092,
+    "tipo": "PF",
+    "razao_social": "Amanda Carvalho Martins",
+    "nome_fantasia": "Amanda Carvalho Martins",
+    "cnpj_cpf": "999.092.644-96",
+    "email": "cliente092@example.com",
+    "telefone": "11 910720629",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1587",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000093,
+    "tipo": "PF",
+    "razao_social": "Ana Martins Ribeiro",
+    "nome_fantasia": "Ana Martins Ribeiro",
+    "cnpj_cpf": "999.093.651-09",
+    "email": "cliente093@example.com",
+    "telefone": "11 910728548",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1624",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000094,
+    "tipo": "PF",
+    "razao_social": "Renata Lima Carvalho",
+    "nome_fantasia": "Renata Lima Carvalho",
+    "cnpj_cpf": "999.094.658-22",
+    "email": "cliente094@example.com",
+    "telefone": "11 910736467",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1661",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000095,
+    "tipo": "PF",
+    "razao_social": "Bruna Gomes Rocha",
+    "nome_fantasia": "Bruna Gomes Rocha",
+    "cnpj_cpf": "999.095.665-35",
+    "email": "cliente095@example.com",
+    "telefone": "11 910744386",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1698",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000096,
+    "tipo": "PF",
+    "razao_social": "Bruno Fernandes Gomes",
+    "nome_fantasia": "Bruno Fernandes Gomes",
+    "cnpj_cpf": "999.096.672-48",
+    "email": "cliente096@example.com",
+    "telefone": "11 910752305",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1735",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000097,
+    "tipo": "PF",
+    "razao_social": "Beatriz Silva Gomes",
+    "nome_fantasia": "Beatriz Silva Gomes",
+    "cnpj_cpf": "999.097.679-61",
+    "email": "cliente097@example.com",
+    "telefone": "11 910760224",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1772",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000098,
+    "tipo": "PF",
+    "razao_social": "Bruna Lima Araújo",
+    "nome_fantasia": "Bruna Lima Araújo",
+    "cnpj_cpf": "999.098.686-74",
+    "email": "cliente098@example.com",
+    "telefone": "11 910768143",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1809",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000099,
+    "tipo": "PF",
+    "razao_social": "Thiago Alves Souza",
+    "nome_fantasia": "Thiago Alves Souza",
+    "cnpj_cpf": "999.099.693-87",
+    "email": "cliente099@example.com",
+    "telefone": "11 910776062",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "46",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000100,
+    "tipo": "PF",
+    "razao_social": "Carolina Souza Araújo",
+    "nome_fantasia": "Carolina Souza Araújo",
+    "cnpj_cpf": "999.100.700-00",
+    "email": "cliente100@example.com",
+    "telefone": "11 910783981",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "83",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000101,
+    "tipo": "PF",
+    "razao_social": "Lucas Ribeiro Silva",
+    "nome_fantasia": "Lucas Ribeiro Silva",
+    "cnpj_cpf": "999.101.707-13",
+    "email": "cliente101@example.com",
+    "telefone": "11 910791900",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "120",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000102,
+    "tipo": "PF",
+    "razao_social": "Caio Alves Souza",
+    "nome_fantasia": "Caio Alves Souza",
+    "cnpj_cpf": "999.102.714-26",
+    "email": "cliente102@example.com",
+    "telefone": "11 910799819",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "157",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000103,
+    "tipo": "PF",
+    "razao_social": "Lucas Fernandes Nascimento",
+    "nome_fantasia": "Lucas Fernandes Nascimento",
+    "cnpj_cpf": "999.103.721-39",
+    "email": "cliente103@example.com",
+    "telefone": "11 910807738",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "194",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000104,
+    "tipo": "PF",
+    "razao_social": "Caio Monteiro Nascimento",
+    "nome_fantasia": "Caio Monteiro Nascimento",
+    "cnpj_cpf": "999.104.728-52",
+    "email": "cliente104@example.com",
+    "telefone": "11 910815657",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "231",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000105,
+    "tipo": "PF",
+    "razao_social": "Gabriela Costa Araújo",
+    "nome_fantasia": "Gabriela Costa Araújo",
+    "cnpj_cpf": "999.105.735-65",
+    "email": "cliente105@example.com",
+    "telefone": "11 910823576",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "268",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000106,
+    "tipo": "PF",
+    "razao_social": "Marina Silva Pereira",
+    "nome_fantasia": "Marina Silva Pereira",
+    "cnpj_cpf": "999.106.742-78",
+    "email": "cliente106@example.com",
+    "telefone": "11 910831495",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "305",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000107,
+    "tipo": "PF",
+    "razao_social": "Gabriela Silva Silva",
+    "nome_fantasia": "Gabriela Silva Silva",
+    "cnpj_cpf": "999.107.749-91",
+    "email": "cliente107@example.com",
+    "telefone": "11 910839414",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "342",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000108,
+    "tipo": "PF",
+    "razao_social": "Larissa Nascimento Almeida",
+    "nome_fantasia": "Larissa Nascimento Almeida",
+    "cnpj_cpf": "999.108.756-04",
+    "email": "cliente108@example.com",
+    "telefone": "11 910847333",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "379",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000109,
+    "tipo": "PF",
+    "razao_social": "Fernanda Rodrigues Santos",
+    "nome_fantasia": "Fernanda Rodrigues Santos",
+    "cnpj_cpf": "999.109.763-17",
+    "email": "cliente109@example.com",
+    "telefone": "11 910855252",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "416",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000110,
+    "tipo": "PF",
+    "razao_social": "Rafael Silva Gomes",
+    "nome_fantasia": "Rafael Silva Gomes",
+    "cnpj_cpf": "999.110.770-30",
+    "email": "cliente110@example.com",
+    "telefone": "11 910863171",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "453",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000111,
+    "tipo": "PF",
+    "razao_social": "Rafael Santos Fernandes",
+    "nome_fantasia": "Rafael Santos Fernandes",
+    "cnpj_cpf": "999.111.777-43",
+    "email": "cliente111@example.com",
+    "telefone": "11 910871090",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "490",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000112,
+    "tipo": "PF",
+    "razao_social": "Rafael Oliveira Nascimento",
+    "nome_fantasia": "Rafael Oliveira Nascimento",
+    "cnpj_cpf": "999.112.784-56",
+    "email": "cliente112@example.com",
+    "telefone": "11 910879009",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "527",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000113,
+    "tipo": "PF",
+    "razao_social": "Bianca Santos Carvalho",
+    "nome_fantasia": "Bianca Santos Carvalho",
+    "cnpj_cpf": "999.113.791-69",
+    "email": "cliente113@example.com",
+    "telefone": "11 910886928",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "564",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000114,
+    "tipo": "PF",
+    "razao_social": "Daniel Costa Ribeiro",
+    "nome_fantasia": "Daniel Costa Ribeiro",
+    "cnpj_cpf": "999.114.798-82",
+    "email": "cliente114@example.com",
+    "telefone": "11 910894847",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "601",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000115,
+    "tipo": "PF",
+    "razao_social": "Débora Souza Carvalho",
+    "nome_fantasia": "Débora Souza Carvalho",
+    "cnpj_cpf": "999.115.805-95",
+    "email": "cliente115@example.com",
+    "telefone": "11 910902766",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "638",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000116,
+    "tipo": "PF",
+    "razao_social": "Beatriz Martins Carvalho",
+    "nome_fantasia": "Beatriz Martins Carvalho",
+    "cnpj_cpf": "999.116.812-08",
+    "email": "cliente116@example.com",
+    "telefone": "11 910910685",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "675",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000117,
+    "tipo": "PF",
+    "razao_social": "Paula Silva Nascimento",
+    "nome_fantasia": "Paula Silva Nascimento",
+    "cnpj_cpf": "999.117.819-21",
+    "email": "cliente117@example.com",
+    "telefone": "11 910918604",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "712",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000118,
+    "tipo": "PF",
+    "razao_social": "Caio Araújo Carvalho",
+    "nome_fantasia": "Caio Araújo Carvalho",
+    "cnpj_cpf": "999.118.826-34",
+    "email": "cliente118@example.com",
+    "telefone": "11 910926523",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "749",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000119,
+    "tipo": "PF",
+    "razao_social": "Renata Pereira Souza",
+    "nome_fantasia": "Renata Pereira Souza",
+    "cnpj_cpf": "999.119.833-47",
+    "email": "cliente119@example.com",
+    "telefone": "11 910934442",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "786",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000120,
+    "tipo": "PF",
+    "razao_social": "Mateus Alves Rocha",
+    "nome_fantasia": "Mateus Alves Rocha",
+    "cnpj_cpf": "999.120.840-60",
+    "email": "cliente120@example.com",
+    "telefone": "11 910942361",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "823",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000121,
+    "tipo": "PF",
+    "razao_social": "Natália Rocha Ribeiro",
+    "nome_fantasia": "Natália Rocha Ribeiro",
+    "cnpj_cpf": "999.121.847-73",
+    "email": "cliente121@example.com",
+    "telefone": "11 910950280",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "860",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000122,
+    "tipo": "PF",
+    "razao_social": "Letícia Silva Carvalho",
+    "nome_fantasia": "Letícia Silva Carvalho",
+    "cnpj_cpf": "999.122.854-86",
+    "email": "cliente122@example.com",
+    "telefone": "11 910958199",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "897",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000123,
+    "tipo": "PF",
+    "razao_social": "Marina Mendes Rocha",
+    "nome_fantasia": "Marina Mendes Rocha",
+    "cnpj_cpf": "999.123.861-99",
+    "email": "cliente123@example.com",
+    "telefone": "11 910966118",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "934",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000124,
+    "tipo": "PF",
+    "razao_social": "Beatriz Fernandes Nascimento",
+    "nome_fantasia": "Beatriz Fernandes Nascimento",
+    "cnpj_cpf": "999.124.868-12",
+    "email": "cliente124@example.com",
+    "telefone": "11 910974037",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "971",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000125,
+    "tipo": "PF",
+    "razao_social": "Caio Pereira Souza",
+    "nome_fantasia": "Caio Pereira Souza",
+    "cnpj_cpf": "999.125.875-25",
+    "email": "cliente125@example.com",
+    "telefone": "11 910981956",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1008",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000126,
+    "tipo": "PF",
+    "razao_social": "Marina Monteiro Rodrigues",
+    "nome_fantasia": "Marina Monteiro Rodrigues",
+    "cnpj_cpf": "999.126.882-38",
+    "email": "cliente126@example.com",
+    "telefone": "11 910989875",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1045",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000127,
+    "tipo": "PF",
+    "razao_social": "Gabriel Nascimento Carvalho",
+    "nome_fantasia": "Gabriel Nascimento Carvalho",
+    "cnpj_cpf": "999.127.889-51",
+    "email": "cliente127@example.com",
+    "telefone": "11 910997794",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1082",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000128,
+    "tipo": "PF",
+    "razao_social": "Daniel Nascimento Costa",
+    "nome_fantasia": "Daniel Nascimento Costa",
+    "cnpj_cpf": "999.128.896-64",
+    "email": "cliente128@example.com",
+    "telefone": "11 911005713",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1119",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000129,
+    "tipo": "PF",
+    "razao_social": "Juliana Rodrigues Fernandes",
+    "nome_fantasia": "Juliana Rodrigues Fernandes",
+    "cnpj_cpf": "999.129.903-77",
+    "email": "cliente129@example.com",
+    "telefone": "11 911013632",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1156",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000130,
+    "tipo": "PF",
+    "razao_social": "Débora Rocha Alves",
+    "nome_fantasia": "Débora Rocha Alves",
+    "cnpj_cpf": "999.130.910-90",
+    "email": "cliente130@example.com",
+    "telefone": "11 911021551",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1193",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000131,
+    "tipo": "PF",
+    "razao_social": "Mateus Araújo Ribeiro",
+    "nome_fantasia": "Mateus Araújo Ribeiro",
+    "cnpj_cpf": "999.131.917-03",
+    "email": "cliente131@example.com",
+    "telefone": "11 911029470",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1230",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000132,
+    "tipo": "PF",
+    "razao_social": "Rafael Martins Souza",
+    "nome_fantasia": "Rafael Martins Souza",
+    "cnpj_cpf": "999.132.924-16",
+    "email": "cliente132@example.com",
+    "telefone": "11 911037389",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1267",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000133,
+    "tipo": "PF",
+    "razao_social": "Paula Costa Lima",
+    "nome_fantasia": "Paula Costa Lima",
+    "cnpj_cpf": "999.133.931-29",
+    "email": "cliente133@example.com",
+    "telefone": "11 911045308",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1304",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000134,
+    "tipo": "PF",
+    "razao_social": "Thiago Silva Lima",
+    "nome_fantasia": "Thiago Silva Lima",
+    "cnpj_cpf": "999.134.938-42",
+    "email": "cliente134@example.com",
+    "telefone": "11 911053227",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1341",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000135,
+    "tipo": "PF",
+    "razao_social": "Mateus Oliveira Ribeiro",
+    "nome_fantasia": "Mateus Oliveira Ribeiro",
+    "cnpj_cpf": "999.135.945-55",
+    "email": "cliente135@example.com",
+    "telefone": "11 911061146",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1378",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000136,
+    "tipo": "PF",
+    "razao_social": "Bianca Gomes Araújo",
+    "nome_fantasia": "Bianca Gomes Araújo",
+    "cnpj_cpf": "999.136.952-68",
+    "email": "cliente136@example.com",
+    "telefone": "11 911069065",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1415",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000137,
+    "tipo": "PF",
+    "razao_social": "Bruno Gomes Rodrigues",
+    "nome_fantasia": "Bruno Gomes Rodrigues",
+    "cnpj_cpf": "999.137.959-81",
+    "email": "cliente137@example.com",
+    "telefone": "11 911076984",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1452",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000138,
+    "tipo": "PF",
+    "razao_social": "Letícia Monteiro Monteiro",
+    "nome_fantasia": "Letícia Monteiro Monteiro",
+    "cnpj_cpf": "999.138.966-94",
+    "email": "cliente138@example.com",
+    "telefone": "11 911084903",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1489",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000139,
+    "tipo": "PF",
+    "razao_social": "Ana Araújo Oliveira",
+    "nome_fantasia": "Ana Araújo Oliveira",
+    "cnpj_cpf": "999.139.973-07",
+    "email": "cliente139@example.com",
+    "telefone": "11 911092822",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1526",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000140,
+    "tipo": "PF",
+    "razao_social": "Luiza Ribeiro Almeida",
+    "nome_fantasia": "Luiza Ribeiro Almeida",
+    "cnpj_cpf": "999.140.980-20",
+    "email": "cliente140@example.com",
+    "telefone": "11 911100741",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1563",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000141,
+    "tipo": "PF",
+    "razao_social": "Lucas Gomes Mendes",
+    "nome_fantasia": "Lucas Gomes Mendes",
+    "cnpj_cpf": "999.141.987-33",
+    "email": "cliente141@example.com",
+    "telefone": "11 911108660",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1600",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000142,
+    "tipo": "PF",
+    "razao_social": "Caio Lima Oliveira",
+    "nome_fantasia": "Caio Lima Oliveira",
+    "cnpj_cpf": "999.142.994-46",
+    "email": "cliente142@example.com",
+    "telefone": "11 911116579",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1637",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000143,
+    "tipo": "PF",
+    "razao_social": "Fernanda Costa Costa",
+    "nome_fantasia": "Fernanda Costa Costa",
+    "cnpj_cpf": "999.143.001-59",
+    "email": "cliente143@example.com",
+    "telefone": "11 911124498",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1674",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000144,
+    "tipo": "PF",
+    "razao_social": "Thiago Nascimento Costa",
+    "nome_fantasia": "Thiago Nascimento Costa",
+    "cnpj_cpf": "999.144.008-72",
+    "email": "cliente144@example.com",
+    "telefone": "11 911132417",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1711",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000145,
+    "tipo": "PF",
+    "razao_social": "Thiago Lima Rodrigues",
+    "nome_fantasia": "Thiago Lima Rodrigues",
+    "cnpj_cpf": "999.145.015-85",
+    "email": "cliente145@example.com",
+    "telefone": "11 911140336",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1748",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000146,
+    "tipo": "PF",
+    "razao_social": "Camila Araújo Nascimento",
+    "nome_fantasia": "Camila Araújo Nascimento",
+    "cnpj_cpf": "999.146.022-98",
+    "email": "cliente146@example.com",
+    "telefone": "11 911148255",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1785",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000147,
+    "tipo": "PF",
+    "razao_social": "Luiza Rocha Lima",
+    "nome_fantasia": "Luiza Rocha Lima",
+    "cnpj_cpf": "999.147.029-11",
+    "email": "cliente147@example.com",
+    "telefone": "11 911156174",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "22",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000148,
+    "tipo": "PF",
+    "razao_social": "Natália Alves Souza",
+    "nome_fantasia": "Natália Alves Souza",
+    "cnpj_cpf": "999.148.036-24",
+    "email": "cliente148@example.com",
+    "telefone": "11 911164093",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "59",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000149,
+    "tipo": "PF",
+    "razao_social": "Gabriela Fernandes Fernandes",
+    "nome_fantasia": "Gabriela Fernandes Fernandes",
+    "cnpj_cpf": "999.149.043-37",
+    "email": "cliente149@example.com",
+    "telefone": "11 911172012",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "96",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000150,
+    "tipo": "PF",
+    "razao_social": "Gabriel Lima Santos",
+    "nome_fantasia": "Gabriel Lima Santos",
+    "cnpj_cpf": "999.150.050-50",
+    "email": "cliente150@example.com",
+    "telefone": "11 911179931",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "133",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000151,
+    "tipo": "PF",
+    "razao_social": "Bianca Fernandes Pereira",
+    "nome_fantasia": "Bianca Fernandes Pereira",
+    "cnpj_cpf": "999.151.057-63",
+    "email": "cliente151@example.com",
+    "telefone": "11 911187850",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "170",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000152,
+    "tipo": "PF",
+    "razao_social": "Juliana Costa Fernandes",
+    "nome_fantasia": "Juliana Costa Fernandes",
+    "cnpj_cpf": "999.152.064-76",
+    "email": "cliente152@example.com",
+    "telefone": "11 911195769",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "207",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000153,
+    "tipo": "PF",
+    "razao_social": "Paula Ribeiro Rocha",
+    "nome_fantasia": "Paula Ribeiro Rocha",
+    "cnpj_cpf": "999.153.071-89",
+    "email": "cliente153@example.com",
+    "telefone": "11 911203688",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "244",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000154,
+    "tipo": "PF",
+    "razao_social": "Beatriz Rodrigues Pereira",
+    "nome_fantasia": "Beatriz Rodrigues Pereira",
+    "cnpj_cpf": "999.154.078-02",
+    "email": "cliente154@example.com",
+    "telefone": "11 911211607",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "281",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000155,
+    "tipo": "PF",
+    "razao_social": "Patrícia Oliveira Souza",
+    "nome_fantasia": "Patrícia Oliveira Souza",
+    "cnpj_cpf": "999.155.085-15",
+    "email": "cliente155@example.com",
+    "telefone": "11 911219526",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "318",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000156,
+    "tipo": "PF",
+    "razao_social": "Gabriela Santos Oliveira",
+    "nome_fantasia": "Gabriela Santos Oliveira",
+    "cnpj_cpf": "999.156.092-28",
+    "email": "cliente156@example.com",
+    "telefone": "11 911227445",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "355",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000157,
+    "tipo": "PF",
+    "razao_social": "Thiago Oliveira Fernandes",
+    "nome_fantasia": "Thiago Oliveira Fernandes",
+    "cnpj_cpf": "999.157.099-41",
+    "email": "cliente157@example.com",
+    "telefone": "11 911235364",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "392",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000158,
+    "tipo": "PF",
+    "razao_social": "Larissa Santos Nascimento",
+    "nome_fantasia": "Larissa Santos Nascimento",
+    "cnpj_cpf": "999.158.106-54",
+    "email": "cliente158@example.com",
+    "telefone": "11 911243283",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "429",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000159,
+    "tipo": "PF",
+    "razao_social": "Paula Alves Lima",
+    "nome_fantasia": "Paula Alves Lima",
+    "cnpj_cpf": "999.159.113-67",
+    "email": "cliente159@example.com",
+    "telefone": "11 911251202",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "466",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000160,
+    "tipo": "PF",
+    "razao_social": "Luiza Nascimento Rodrigues",
+    "nome_fantasia": "Luiza Nascimento Rodrigues",
+    "cnpj_cpf": "999.160.120-80",
+    "email": "cliente160@example.com",
+    "telefone": "11 911259121",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "503",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000161,
+    "tipo": "PF",
+    "razao_social": "Camila Araújo Gomes",
+    "nome_fantasia": "Camila Araújo Gomes",
+    "cnpj_cpf": "999.161.127-93",
+    "email": "cliente161@example.com",
+    "telefone": "11 911267040",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "540",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000162,
+    "tipo": "PF",
+    "razao_social": "Larissa Mendes Rodrigues",
+    "nome_fantasia": "Larissa Mendes Rodrigues",
+    "cnpj_cpf": "999.162.134-06",
+    "email": "cliente162@example.com",
+    "telefone": "11 911274959",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "577",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000163,
+    "tipo": "PF",
+    "razao_social": "Lucas Almeida Martins",
+    "nome_fantasia": "Lucas Almeida Martins",
+    "cnpj_cpf": "999.163.141-19",
+    "email": "cliente163@example.com",
+    "telefone": "11 911282878",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "614",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000164,
+    "tipo": "PF",
+    "razao_social": "Luiza Fernandes Rocha",
+    "nome_fantasia": "Luiza Fernandes Rocha",
+    "cnpj_cpf": "999.164.148-32",
+    "email": "cliente164@example.com",
+    "telefone": "11 911290797",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "651",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000165,
+    "tipo": "PF",
+    "razao_social": "Larissa Carvalho Oliveira",
+    "nome_fantasia": "Larissa Carvalho Oliveira",
+    "cnpj_cpf": "999.165.155-45",
+    "email": "cliente165@example.com",
+    "telefone": "11 911298716",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "688",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000166,
+    "tipo": "PF",
+    "razao_social": "Luiza Carvalho Costa",
+    "nome_fantasia": "Luiza Carvalho Costa",
+    "cnpj_cpf": "999.166.162-58",
+    "email": "cliente166@example.com",
+    "telefone": "11 911306635",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "725",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000167,
+    "tipo": "PF",
+    "razao_social": "Renata Pereira Lima",
+    "nome_fantasia": "Renata Pereira Lima",
+    "cnpj_cpf": "999.167.169-71",
+    "email": "cliente167@example.com",
+    "telefone": "11 911314554",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "762",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000168,
+    "tipo": "PF",
+    "razao_social": "Lucas Mendes Martins",
+    "nome_fantasia": "Lucas Mendes Martins",
+    "cnpj_cpf": "999.168.176-84",
+    "email": "cliente168@example.com",
+    "telefone": "11 911322473",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "799",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000169,
+    "tipo": "PF",
+    "razao_social": "Daniel Costa Mendes",
+    "nome_fantasia": "Daniel Costa Mendes",
+    "cnpj_cpf": "999.169.183-97",
+    "email": "cliente169@example.com",
+    "telefone": "11 911330392",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "836",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000170,
+    "tipo": "PF",
+    "razao_social": "Gabriel Almeida Santos",
+    "nome_fantasia": "Gabriel Almeida Santos",
+    "cnpj_cpf": "999.170.190-10",
+    "email": "cliente170@example.com",
+    "telefone": "11 911338311",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "873",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000171,
+    "tipo": "PF",
+    "razao_social": "Larissa Santos Rodrigues",
+    "nome_fantasia": "Larissa Santos Rodrigues",
+    "cnpj_cpf": "999.171.197-23",
+    "email": "cliente171@example.com",
+    "telefone": "11 911346230",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "910",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000172,
+    "tipo": "PF",
+    "razao_social": "Letícia Nascimento Almeida",
+    "nome_fantasia": "Letícia Nascimento Almeida",
+    "cnpj_cpf": "999.172.204-36",
+    "email": "cliente172@example.com",
+    "telefone": "11 911354149",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "947",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000173,
+    "tipo": "PF",
+    "razao_social": "Débora Monteiro Nascimento",
+    "nome_fantasia": "Débora Monteiro Nascimento",
+    "cnpj_cpf": "999.173.211-49",
+    "email": "cliente173@example.com",
+    "telefone": "11 911362068",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "984",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000174,
+    "tipo": "PF",
+    "razao_social": "Lucas Pereira Oliveira",
+    "nome_fantasia": "Lucas Pereira Oliveira",
+    "cnpj_cpf": "999.174.218-62",
+    "email": "cliente174@example.com",
+    "telefone": "11 911369987",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1021",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000175,
+    "tipo": "PF",
+    "razao_social": "Caio Araújo Silva",
+    "nome_fantasia": "Caio Araújo Silva",
+    "cnpj_cpf": "999.175.225-75",
+    "email": "cliente175@example.com",
+    "telefone": "11 911377906",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1058",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000176,
+    "tipo": "PF",
+    "razao_social": "Juliana Rocha Mendes",
+    "nome_fantasia": "Juliana Rocha Mendes",
+    "cnpj_cpf": "999.176.232-88",
+    "email": "cliente176@example.com",
+    "telefone": "11 911385825",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1095",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000177,
+    "tipo": "PF",
+    "razao_social": "Gabriel Santos Ribeiro",
+    "nome_fantasia": "Gabriel Santos Ribeiro",
+    "cnpj_cpf": "999.177.239-01",
+    "email": "cliente177@example.com",
+    "telefone": "11 911393744",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1132",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000178,
+    "tipo": "PF",
+    "razao_social": "Bruna Almeida Silva",
+    "nome_fantasia": "Bruna Almeida Silva",
+    "cnpj_cpf": "999.178.246-14",
+    "email": "cliente178@example.com",
+    "telefone": "11 911401663",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1169",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000179,
+    "tipo": "PF",
+    "razao_social": "Rafael Martins Gomes",
+    "nome_fantasia": "Rafael Martins Gomes",
+    "cnpj_cpf": "999.179.253-27",
+    "email": "cliente179@example.com",
+    "telefone": "11 911409582",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1206",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000180,
+    "tipo": "PF",
+    "razao_social": "Letícia Nascimento Martins",
+    "nome_fantasia": "Letícia Nascimento Martins",
+    "cnpj_cpf": "999.180.260-40",
+    "email": "cliente180@example.com",
+    "telefone": "11 911417501",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1243",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000181,
+    "tipo": "PF",
+    "razao_social": "Bruno Nascimento Lima",
+    "nome_fantasia": "Bruno Nascimento Lima",
+    "cnpj_cpf": "999.181.267-53",
+    "email": "cliente181@example.com",
+    "telefone": "11 911425420",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1280",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000182,
+    "tipo": "PF",
+    "razao_social": "Larissa Almeida Pereira",
+    "nome_fantasia": "Larissa Almeida Pereira",
+    "cnpj_cpf": "999.182.274-66",
+    "email": "cliente182@example.com",
+    "telefone": "11 911433339",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1317",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000183,
+    "tipo": "PF",
+    "razao_social": "Débora Fernandes Lima",
+    "nome_fantasia": "Débora Fernandes Lima",
+    "cnpj_cpf": "999.183.281-79",
+    "email": "cliente183@example.com",
+    "telefone": "11 911441258",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1354",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000184,
+    "tipo": "PF",
+    "razao_social": "Bruno Monteiro Rodrigues",
+    "nome_fantasia": "Bruno Monteiro Rodrigues",
+    "cnpj_cpf": "999.184.288-92",
+    "email": "cliente184@example.com",
+    "telefone": "11 911449177",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1391",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000185,
+    "tipo": "PF",
+    "razao_social": "Ana Fernandes Mendes",
+    "nome_fantasia": "Ana Fernandes Mendes",
+    "cnpj_cpf": "999.185.295-05",
+    "email": "cliente185@example.com",
+    "telefone": "11 911457096",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1428",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000186,
+    "tipo": "PF",
+    "razao_social": "Mateus Nascimento Souza",
+    "nome_fantasia": "Mateus Nascimento Souza",
+    "cnpj_cpf": "999.186.302-18",
+    "email": "cliente186@example.com",
+    "telefone": "11 911465015",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1465",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000187,
+    "tipo": "PF",
+    "razao_social": "Beatriz Lima Ribeiro",
+    "nome_fantasia": "Beatriz Lima Ribeiro",
+    "cnpj_cpf": "999.187.309-31",
+    "email": "cliente187@example.com",
+    "telefone": "11 911472934",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1502",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000188,
+    "tipo": "PF",
+    "razao_social": "Gabriel Rocha Silva",
+    "nome_fantasia": "Gabriel Rocha Silva",
+    "cnpj_cpf": "999.188.316-44",
+    "email": "cliente188@example.com",
+    "telefone": "11 911480853",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1539",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000189,
+    "tipo": "PF",
+    "razao_social": "Renata Mendes Gomes",
+    "nome_fantasia": "Renata Mendes Gomes",
+    "cnpj_cpf": "999.189.323-57",
+    "email": "cliente189@example.com",
+    "telefone": "11 911488772",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1576",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000190,
+    "tipo": "PF",
+    "razao_social": "Gabriel Silva Araújo",
+    "nome_fantasia": "Gabriel Silva Araújo",
+    "cnpj_cpf": "999.190.330-70",
+    "email": "cliente190@example.com",
+    "telefone": "11 911496691",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1613",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000191,
+    "tipo": "PF",
+    "razao_social": "Luiza Fernandes Rocha",
+    "nome_fantasia": "Luiza Fernandes Rocha",
+    "cnpj_cpf": "999.191.337-83",
+    "email": "cliente191@example.com",
+    "telefone": "11 911504610",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1650",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000192,
+    "tipo": "PF",
+    "razao_social": "Thiago Costa Alves",
+    "nome_fantasia": "Thiago Costa Alves",
+    "cnpj_cpf": "999.192.344-96",
+    "email": "cliente192@example.com",
+    "telefone": "11 911512529",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1687",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000193,
+    "tipo": "PF",
+    "razao_social": "Juliana Alves Carvalho",
+    "nome_fantasia": "Juliana Alves Carvalho",
+    "cnpj_cpf": "999.193.351-09",
+    "email": "cliente193@example.com",
+    "telefone": "11 911520448",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1724",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000194,
+    "tipo": "PF",
+    "razao_social": "Gustavo Nascimento Monteiro",
+    "nome_fantasia": "Gustavo Nascimento Monteiro",
+    "cnpj_cpf": "999.194.358-22",
+    "email": "cliente194@example.com",
+    "telefone": "11 911528367",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1761",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000195,
+    "tipo": "PF",
+    "razao_social": "Bruno Fernandes Martins",
+    "nome_fantasia": "Bruno Fernandes Martins",
+    "cnpj_cpf": "999.195.365-35",
+    "email": "cliente195@example.com",
+    "telefone": "11 911536286",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1798",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000196,
+    "tipo": "PF",
+    "razao_social": "Débora Rocha Gomes",
+    "nome_fantasia": "Débora Rocha Gomes",
+    "cnpj_cpf": "999.196.372-48",
+    "email": "cliente196@example.com",
+    "telefone": "11 911544205",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "35",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000197,
+    "tipo": "PF",
+    "razao_social": "Luiza Almeida Ribeiro",
+    "nome_fantasia": "Luiza Almeida Ribeiro",
+    "cnpj_cpf": "999.197.379-61",
+    "email": "cliente197@example.com",
+    "telefone": "11 911552124",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "72",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000198,
+    "tipo": "PF",
+    "razao_social": "Débora Oliveira Araújo",
+    "nome_fantasia": "Débora Oliveira Araújo",
+    "cnpj_cpf": "999.198.386-74",
+    "email": "cliente198@example.com",
+    "telefone": "11 911560043",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "109",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000199,
+    "tipo": "PF",
+    "razao_social": "Natália Ribeiro Fernandes",
+    "nome_fantasia": "Natália Ribeiro Fernandes",
+    "cnpj_cpf": "999.199.393-87",
+    "email": "cliente199@example.com",
+    "telefone": "11 911567962",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "146",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000200,
+    "tipo": "PF",
+    "razao_social": "Juliana Oliveira Souza",
+    "nome_fantasia": "Juliana Oliveira Souza",
+    "cnpj_cpf": "999.200.400-00",
+    "email": "cliente200@example.com",
+    "telefone": "11 911575881",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "183",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000201,
+    "tipo": "PF",
+    "razao_social": "Lucas Alves Martins",
+    "nome_fantasia": "Lucas Alves Martins",
+    "cnpj_cpf": "999.201.407-13",
+    "email": "cliente201@example.com",
+    "telefone": "11 911583800",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "220",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000202,
+    "tipo": "PF",
+    "razao_social": "Letícia Monteiro Souza",
+    "nome_fantasia": "Letícia Monteiro Souza",
+    "cnpj_cpf": "999.202.414-26",
+    "email": "cliente202@example.com",
+    "telefone": "11 911591719",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "257",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000203,
+    "tipo": "PF",
+    "razao_social": "Carolina Rodrigues Alves",
+    "nome_fantasia": "Carolina Rodrigues Alves",
+    "cnpj_cpf": "999.203.421-39",
+    "email": "cliente203@example.com",
+    "telefone": "11 911599638",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "294",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000204,
+    "tipo": "PF",
+    "razao_social": "Rafael Carvalho Alves",
+    "nome_fantasia": "Rafael Carvalho Alves",
+    "cnpj_cpf": "999.204.428-52",
+    "email": "cliente204@example.com",
+    "telefone": "11 911607557",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "331",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000205,
+    "tipo": "PF",
+    "razao_social": "Gabriela Lima Rocha",
+    "nome_fantasia": "Gabriela Lima Rocha",
+    "cnpj_cpf": "999.205.435-65",
+    "email": "cliente205@example.com",
+    "telefone": "11 911615476",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "368",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000206,
+    "tipo": "PF",
+    "razao_social": "Paula Rodrigues Monteiro",
+    "nome_fantasia": "Paula Rodrigues Monteiro",
+    "cnpj_cpf": "999.206.442-78",
+    "email": "cliente206@example.com",
+    "telefone": "11 911623395",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "405",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000207,
+    "tipo": "PF",
+    "razao_social": "Camila Rodrigues Martins",
+    "nome_fantasia": "Camila Rodrigues Martins",
+    "cnpj_cpf": "999.207.449-91",
+    "email": "cliente207@example.com",
+    "telefone": "11 911631314",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "442",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000208,
+    "tipo": "PF",
+    "razao_social": "Gabriela Nascimento Martins",
+    "nome_fantasia": "Gabriela Nascimento Martins",
+    "cnpj_cpf": "999.208.456-04",
+    "email": "cliente208@example.com",
+    "telefone": "11 911639233",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "479",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000209,
+    "tipo": "PF",
+    "razao_social": "Bruno Almeida Rocha",
+    "nome_fantasia": "Bruno Almeida Rocha",
+    "cnpj_cpf": "999.209.463-17",
+    "email": "cliente209@example.com",
+    "telefone": "11 911647152",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "516",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000210,
+    "tipo": "PF",
+    "razao_social": "Larissa Carvalho Lima",
+    "nome_fantasia": "Larissa Carvalho Lima",
+    "cnpj_cpf": "999.210.470-30",
+    "email": "cliente210@example.com",
+    "telefone": "11 911655071",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "553",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000211,
+    "tipo": "PF",
+    "razao_social": "Daniel Fernandes Rocha",
+    "nome_fantasia": "Daniel Fernandes Rocha",
+    "cnpj_cpf": "999.211.477-43",
+    "email": "cliente211@example.com",
+    "telefone": "11 911662990",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "590",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000212,
+    "tipo": "PF",
+    "razao_social": "Juliana Martins Rocha",
+    "nome_fantasia": "Juliana Martins Rocha",
+    "cnpj_cpf": "999.212.484-56",
+    "email": "cliente212@example.com",
+    "telefone": "11 911670909",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "627",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000213,
+    "tipo": "PF",
+    "razao_social": "Paula Rocha Ribeiro",
+    "nome_fantasia": "Paula Rocha Ribeiro",
+    "cnpj_cpf": "999.213.491-69",
+    "email": "cliente213@example.com",
+    "telefone": "11 911678828",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "664",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000214,
+    "tipo": "PF",
+    "razao_social": "Luiza Fernandes Santos",
+    "nome_fantasia": "Luiza Fernandes Santos",
+    "cnpj_cpf": "999.214.498-82",
+    "email": "cliente214@example.com",
+    "telefone": "11 911686747",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "701",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000215,
+    "tipo": "PF",
+    "razao_social": "Paula Souza Mendes",
+    "nome_fantasia": "Paula Souza Mendes",
+    "cnpj_cpf": "999.215.505-95",
+    "email": "cliente215@example.com",
+    "telefone": "11 911694666",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "738",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000216,
+    "tipo": "PF",
+    "razao_social": "Gabriel Martins Monteiro",
+    "nome_fantasia": "Gabriel Martins Monteiro",
+    "cnpj_cpf": "999.216.512-08",
+    "email": "cliente216@example.com",
+    "telefone": "11 911702585",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "775",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000217,
+    "tipo": "PF",
+    "razao_social": "Marina Rodrigues Rocha",
+    "nome_fantasia": "Marina Rodrigues Rocha",
+    "cnpj_cpf": "999.217.519-21",
+    "email": "cliente217@example.com",
+    "telefone": "11 911710504",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "812",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000218,
+    "tipo": "PF",
+    "razao_social": "Débora Fernandes Carvalho",
+    "nome_fantasia": "Débora Fernandes Carvalho",
+    "cnpj_cpf": "999.218.526-34",
+    "email": "cliente218@example.com",
+    "telefone": "11 911718423",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "849",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000219,
+    "tipo": "PF",
+    "razao_social": "Natália Costa Oliveira",
+    "nome_fantasia": "Natália Costa Oliveira",
+    "cnpj_cpf": "999.219.533-47",
+    "email": "cliente219@example.com",
+    "telefone": "11 911726342",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "886",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000220,
+    "tipo": "PF",
+    "razao_social": "Renata Martins Rodrigues",
+    "nome_fantasia": "Renata Martins Rodrigues",
+    "cnpj_cpf": "999.220.540-60",
+    "email": "cliente220@example.com",
+    "telefone": "11 911734261",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "923",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000221,
+    "tipo": "PF",
+    "razao_social": "Bruno Nascimento Oliveira",
+    "nome_fantasia": "Bruno Nascimento Oliveira",
+    "cnpj_cpf": "999.221.547-73",
+    "email": "cliente221@example.com",
+    "telefone": "11 911742180",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "960",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000222,
+    "tipo": "PF",
+    "razao_social": "Lucas Gomes Mendes",
+    "nome_fantasia": "Lucas Gomes Mendes",
+    "cnpj_cpf": "999.222.554-86",
+    "email": "cliente222@example.com",
+    "telefone": "11 911750099",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "997",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000223,
+    "tipo": "PF",
+    "razao_social": "Larissa Fernandes Lima",
+    "nome_fantasia": "Larissa Fernandes Lima",
+    "cnpj_cpf": "999.223.561-99",
+    "email": "cliente223@example.com",
+    "telefone": "11 911758018",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1034",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000224,
+    "tipo": "PF",
+    "razao_social": "Renata Santos Nascimento",
+    "nome_fantasia": "Renata Santos Nascimento",
+    "cnpj_cpf": "999.224.568-12",
+    "email": "cliente224@example.com",
+    "telefone": "11 911765937",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1071",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000225,
+    "tipo": "PF",
+    "razao_social": "Bruno Rodrigues Fernandes",
+    "nome_fantasia": "Bruno Rodrigues Fernandes",
+    "cnpj_cpf": "999.225.575-25",
+    "email": "cliente225@example.com",
+    "telefone": "11 911773856",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1108",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000226,
+    "tipo": "PF",
+    "razao_social": "Juliana Lima Gomes",
+    "nome_fantasia": "Juliana Lima Gomes",
+    "cnpj_cpf": "999.226.582-38",
+    "email": "cliente226@example.com",
+    "telefone": "11 911781775",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1145",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000227,
+    "tipo": "PF",
+    "razao_social": "Felipe Fernandes Gomes",
+    "nome_fantasia": "Felipe Fernandes Gomes",
+    "cnpj_cpf": "999.227.589-51",
+    "email": "cliente227@example.com",
+    "telefone": "11 911789694",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1182",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000228,
+    "tipo": "PF",
+    "razao_social": "Caio Silva Alves",
+    "nome_fantasia": "Caio Silva Alves",
+    "cnpj_cpf": "999.228.596-64",
+    "email": "cliente228@example.com",
+    "telefone": "11 911797613",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1219",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000229,
+    "tipo": "PF",
+    "razao_social": "Camila Monteiro Souza",
+    "nome_fantasia": "Camila Monteiro Souza",
+    "cnpj_cpf": "999.229.603-77",
+    "email": "cliente229@example.com",
+    "telefone": "11 911805532",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1256",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000230,
+    "tipo": "PF",
+    "razao_social": "Daniel Martins Carvalho",
+    "nome_fantasia": "Daniel Martins Carvalho",
+    "cnpj_cpf": "999.230.610-90",
+    "email": "cliente230@example.com",
+    "telefone": "11 911813451",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1293",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000231,
+    "tipo": "PF",
+    "razao_social": "Isabela Rocha Monteiro",
+    "nome_fantasia": "Isabela Rocha Monteiro",
+    "cnpj_cpf": "999.231.617-03",
+    "email": "cliente231@example.com",
+    "telefone": "11 911821370",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1330",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000232,
+    "tipo": "PF",
+    "razao_social": "Juliana Fernandes Monteiro",
+    "nome_fantasia": "Juliana Fernandes Monteiro",
+    "cnpj_cpf": "999.232.624-16",
+    "email": "cliente232@example.com",
+    "telefone": "11 911829289",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1367",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000233,
+    "tipo": "PF",
+    "razao_social": "Bianca Nascimento Mendes",
+    "nome_fantasia": "Bianca Nascimento Mendes",
+    "cnpj_cpf": "999.233.631-29",
+    "email": "cliente233@example.com",
+    "telefone": "11 911837208",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1404",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000234,
+    "tipo": "PF",
+    "razao_social": "Juliana Oliveira Monteiro",
+    "nome_fantasia": "Juliana Oliveira Monteiro",
+    "cnpj_cpf": "999.234.638-42",
+    "email": "cliente234@example.com",
+    "telefone": "11 911845127",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1441",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000235,
+    "tipo": "PF",
+    "razao_social": "Ana Oliveira Ribeiro",
+    "nome_fantasia": "Ana Oliveira Ribeiro",
+    "cnpj_cpf": "999.235.645-55",
+    "email": "cliente235@example.com",
+    "telefone": "11 911853046",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1478",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000236,
+    "tipo": "PF",
+    "razao_social": "Thiago Pereira Fernandes",
+    "nome_fantasia": "Thiago Pereira Fernandes",
+    "cnpj_cpf": "999.236.652-68",
+    "email": "cliente236@example.com",
+    "telefone": "11 911860965",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1515",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000237,
+    "tipo": "PF",
+    "razao_social": "Fernanda Nascimento Rodrigues",
+    "nome_fantasia": "Fernanda Nascimento Rodrigues",
+    "cnpj_cpf": "999.237.659-81",
+    "email": "cliente237@example.com",
+    "telefone": "11 911868884",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1552",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000238,
+    "tipo": "PF",
+    "razao_social": "Ana Souza Souza",
+    "nome_fantasia": "Ana Souza Souza",
+    "cnpj_cpf": "999.238.666-94",
+    "email": "cliente238@example.com",
+    "telefone": "11 911876803",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1589",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000239,
+    "tipo": "PF",
+    "razao_social": "Thiago Gomes Rocha",
+    "nome_fantasia": "Thiago Gomes Rocha",
+    "cnpj_cpf": "999.239.673-07",
+    "email": "cliente239@example.com",
+    "telefone": "11 911884722",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1626",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000240,
+    "tipo": "PF",
+    "razao_social": "Rafael Mendes Costa",
+    "nome_fantasia": "Rafael Mendes Costa",
+    "cnpj_cpf": "999.240.680-20",
+    "email": "cliente240@example.com",
+    "telefone": "11 911892641",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1663",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000241,
+    "tipo": "PF",
+    "razao_social": "Amanda Araújo Santos",
+    "nome_fantasia": "Amanda Araújo Santos",
+    "cnpj_cpf": "999.241.687-33",
+    "email": "cliente241@example.com",
+    "telefone": "11 911900560",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1700",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000242,
+    "tipo": "PF",
+    "razao_social": "Lucas Almeida Gomes",
+    "nome_fantasia": "Lucas Almeida Gomes",
+    "cnpj_cpf": "999.242.694-46",
+    "email": "cliente242@example.com",
+    "telefone": "11 911908479",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1737",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000243,
+    "tipo": "PF",
+    "razao_social": "Camila Almeida Santos",
+    "nome_fantasia": "Camila Almeida Santos",
+    "cnpj_cpf": "999.243.701-59",
+    "email": "cliente243@example.com",
+    "telefone": "11 911916398",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1774",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000244,
+    "tipo": "PF",
+    "razao_social": "Rafael Santos Rodrigues",
+    "nome_fantasia": "Rafael Santos Rodrigues",
+    "cnpj_cpf": "999.244.708-72",
+    "email": "cliente244@example.com",
+    "telefone": "11 911924317",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1811",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000245,
+    "tipo": "PF",
+    "razao_social": "Fernanda Mendes Mendes",
+    "nome_fantasia": "Fernanda Mendes Mendes",
+    "cnpj_cpf": "999.245.715-85",
+    "email": "cliente245@example.com",
+    "telefone": "11 911932236",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "48",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000246,
+    "tipo": "PF",
+    "razao_social": "Rafael Rodrigues Souza",
+    "nome_fantasia": "Rafael Rodrigues Souza",
+    "cnpj_cpf": "999.246.722-98",
+    "email": "cliente246@example.com",
+    "telefone": "11 911940155",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "85",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000247,
+    "tipo": "PF",
+    "razao_social": "Caio Santos Alves",
+    "nome_fantasia": "Caio Santos Alves",
+    "cnpj_cpf": "999.247.729-11",
+    "email": "cliente247@example.com",
+    "telefone": "11 911948074",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "122",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000248,
+    "tipo": "PF",
+    "razao_social": "Marina Carvalho Gomes",
+    "nome_fantasia": "Marina Carvalho Gomes",
+    "cnpj_cpf": "999.248.736-24",
+    "email": "cliente248@example.com",
+    "telefone": "11 911955993",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "159",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000249,
+    "tipo": "PF",
+    "razao_social": "Rafael Rodrigues Ribeiro",
+    "nome_fantasia": "Rafael Rodrigues Ribeiro",
+    "cnpj_cpf": "999.249.743-37",
+    "email": "cliente249@example.com",
+    "telefone": "11 911963912",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "196",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000250,
+    "tipo": "PF",
+    "razao_social": "Caio Souza Carvalho",
+    "nome_fantasia": "Caio Souza Carvalho",
+    "cnpj_cpf": "999.250.750-50",
+    "email": "cliente250@example.com",
+    "telefone": "11 911971831",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "233",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000251,
+    "tipo": "PF",
+    "razao_social": "Beatriz Costa Costa",
+    "nome_fantasia": "Beatriz Costa Costa",
+    "cnpj_cpf": "999.251.757-63",
+    "email": "cliente251@example.com",
+    "telefone": "11 911979750",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "270",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000252,
+    "tipo": "PF",
+    "razao_social": "Carolina Oliveira Gomes",
+    "nome_fantasia": "Carolina Oliveira Gomes",
+    "cnpj_cpf": "999.252.764-76",
+    "email": "cliente252@example.com",
+    "telefone": "11 911987669",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "307",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000253,
+    "tipo": "PF",
+    "razao_social": "Bianca Nascimento Araújo",
+    "nome_fantasia": "Bianca Nascimento Araújo",
+    "cnpj_cpf": "999.253.771-89",
+    "email": "cliente253@example.com",
+    "telefone": "11 911995588",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "344",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000254,
+    "tipo": "PF",
+    "razao_social": "Isabela Silva Silva",
+    "nome_fantasia": "Isabela Silva Silva",
+    "cnpj_cpf": "999.254.778-02",
+    "email": "cliente254@example.com",
+    "telefone": "11 912003507",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "381",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000255,
+    "tipo": "PF",
+    "razao_social": "Rafael Almeida Lima",
+    "nome_fantasia": "Rafael Almeida Lima",
+    "cnpj_cpf": "999.255.785-15",
+    "email": "cliente255@example.com",
+    "telefone": "11 912011426",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "418",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000256,
+    "tipo": "PF",
+    "razao_social": "Luiza Alves Araújo",
+    "nome_fantasia": "Luiza Alves Araújo",
+    "cnpj_cpf": "999.256.792-28",
+    "email": "cliente256@example.com",
+    "telefone": "11 912019345",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "455",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000257,
+    "tipo": "PF",
+    "razao_social": "Rafael Souza Alves",
+    "nome_fantasia": "Rafael Souza Alves",
+    "cnpj_cpf": "999.257.799-41",
+    "email": "cliente257@example.com",
+    "telefone": "11 912027264",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "492",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000258,
+    "tipo": "PF",
+    "razao_social": "Letícia Rodrigues Gomes",
+    "nome_fantasia": "Letícia Rodrigues Gomes",
+    "cnpj_cpf": "999.258.806-54",
+    "email": "cliente258@example.com",
+    "telefone": "11 912035183",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "529",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000259,
+    "tipo": "PF",
+    "razao_social": "Camila Nascimento Carvalho",
+    "nome_fantasia": "Camila Nascimento Carvalho",
+    "cnpj_cpf": "999.259.813-67",
+    "email": "cliente259@example.com",
+    "telefone": "11 912043102",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "566",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000260,
+    "tipo": "PF",
+    "razao_social": "Felipe Pereira Souza",
+    "nome_fantasia": "Felipe Pereira Souza",
+    "cnpj_cpf": "999.260.820-80",
+    "email": "cliente260@example.com",
+    "telefone": "11 912051021",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "603",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000261,
+    "tipo": "PF",
+    "razao_social": "Juliana Alves Almeida",
+    "nome_fantasia": "Juliana Alves Almeida",
+    "cnpj_cpf": "999.261.827-93",
+    "email": "cliente261@example.com",
+    "telefone": "11 912058940",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "640",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000262,
+    "tipo": "PF",
+    "razao_social": "Gabriel Almeida Rodrigues",
+    "nome_fantasia": "Gabriel Almeida Rodrigues",
+    "cnpj_cpf": "999.262.834-06",
+    "email": "cliente262@example.com",
+    "telefone": "11 912066859",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "677",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000263,
+    "tipo": "PF",
+    "razao_social": "Beatriz Pereira Mendes",
+    "nome_fantasia": "Beatriz Pereira Mendes",
+    "cnpj_cpf": "999.263.841-19",
+    "email": "cliente263@example.com",
+    "telefone": "11 912074778",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "714",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000264,
+    "tipo": "PF",
+    "razao_social": "Bruna Carvalho Gomes",
+    "nome_fantasia": "Bruna Carvalho Gomes",
+    "cnpj_cpf": "999.264.848-32",
+    "email": "cliente264@example.com",
+    "telefone": "11 912082697",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "751",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000265,
+    "tipo": "PF",
+    "razao_social": "Letícia Almeida Souza",
+    "nome_fantasia": "Letícia Almeida Souza",
+    "cnpj_cpf": "999.265.855-45",
+    "email": "cliente265@example.com",
+    "telefone": "11 912090616",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "788",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000266,
+    "tipo": "PF",
+    "razao_social": "Gabriel Carvalho Ribeiro",
+    "nome_fantasia": "Gabriel Carvalho Ribeiro",
+    "cnpj_cpf": "999.266.862-58",
+    "email": "cliente266@example.com",
+    "telefone": "11 912098535",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "825",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000267,
+    "tipo": "PF",
+    "razao_social": "Carolina Monteiro Carvalho",
+    "nome_fantasia": "Carolina Monteiro Carvalho",
+    "cnpj_cpf": "999.267.869-71",
+    "email": "cliente267@example.com",
+    "telefone": "11 912106454",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "862",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000268,
+    "tipo": "PF",
+    "razao_social": "Daniel Ribeiro Almeida",
+    "nome_fantasia": "Daniel Ribeiro Almeida",
+    "cnpj_cpf": "999.268.876-84",
+    "email": "cliente268@example.com",
+    "telefone": "11 912114373",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "899",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000269,
+    "tipo": "PF",
+    "razao_social": "Gabriela Gomes Ribeiro",
+    "nome_fantasia": "Gabriela Gomes Ribeiro",
+    "cnpj_cpf": "999.269.883-97",
+    "email": "cliente269@example.com",
+    "telefone": "11 912122292",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "936",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000270,
+    "tipo": "PF",
+    "razao_social": "Ana Nascimento Lima",
+    "nome_fantasia": "Ana Nascimento Lima",
+    "cnpj_cpf": "999.270.890-10",
+    "email": "cliente270@example.com",
+    "telefone": "11 912130211",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "973",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000271,
+    "tipo": "PF",
+    "razao_social": "Rafael Monteiro Pereira",
+    "nome_fantasia": "Rafael Monteiro Pereira",
+    "cnpj_cpf": "999.271.897-23",
+    "email": "cliente271@example.com",
+    "telefone": "11 912138130",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1010",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000272,
+    "tipo": "PF",
+    "razao_social": "Débora Pereira Souza",
+    "nome_fantasia": "Débora Pereira Souza",
+    "cnpj_cpf": "999.272.904-36",
+    "email": "cliente272@example.com",
+    "telefone": "11 912146049",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1047",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000273,
+    "tipo": "PF",
+    "razao_social": "Bruna Lima Nascimento",
+    "nome_fantasia": "Bruna Lima Nascimento",
+    "cnpj_cpf": "999.273.911-49",
+    "email": "cliente273@example.com",
+    "telefone": "11 912153968",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1084",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000274,
+    "tipo": "PF",
+    "razao_social": "Paula Pereira Oliveira",
+    "nome_fantasia": "Paula Pereira Oliveira",
+    "cnpj_cpf": "999.274.918-62",
+    "email": "cliente274@example.com",
+    "telefone": "11 912161887",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1121",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000275,
+    "tipo": "PF",
+    "razao_social": "Daniel Oliveira Gomes",
+    "nome_fantasia": "Daniel Oliveira Gomes",
+    "cnpj_cpf": "999.275.925-75",
+    "email": "cliente275@example.com",
+    "telefone": "11 912169806",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1158",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000276,
+    "tipo": "PF",
+    "razao_social": "Patrícia Araújo Nascimento",
+    "nome_fantasia": "Patrícia Araújo Nascimento",
+    "cnpj_cpf": "999.276.932-88",
+    "email": "cliente276@example.com",
+    "telefone": "11 912177725",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1195",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000277,
+    "tipo": "PF",
+    "razao_social": "Renata Almeida Almeida",
+    "nome_fantasia": "Renata Almeida Almeida",
+    "cnpj_cpf": "999.277.939-01",
+    "email": "cliente277@example.com",
+    "telefone": "11 912185644",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1232",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000278,
+    "tipo": "PF",
+    "razao_social": "Daniel Silva Costa",
+    "nome_fantasia": "Daniel Silva Costa",
+    "cnpj_cpf": "999.278.946-14",
+    "email": "cliente278@example.com",
+    "telefone": "11 912193563",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1269",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000279,
+    "tipo": "PF",
+    "razao_social": "Bruno Almeida Alves",
+    "nome_fantasia": "Bruno Almeida Alves",
+    "cnpj_cpf": "999.279.953-27",
+    "email": "cliente279@example.com",
+    "telefone": "11 912201482",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1306",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000280,
+    "tipo": "PF",
+    "razao_social": "Mateus Almeida Araújo",
+    "nome_fantasia": "Mateus Almeida Araújo",
+    "cnpj_cpf": "999.280.960-40",
+    "email": "cliente280@example.com",
+    "telefone": "11 912209401",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "1343",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000281,
+    "tipo": "PF",
+    "razao_social": "Camila Souza Ribeiro",
+    "nome_fantasia": "Camila Souza Ribeiro",
+    "cnpj_cpf": "999.281.967-53",
+    "email": "cliente281@example.com",
+    "telefone": "11 912217320",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1380",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000282,
+    "tipo": "PF",
+    "razao_social": "Gabriela Santos Rodrigues",
+    "nome_fantasia": "Gabriela Santos Rodrigues",
+    "cnpj_cpf": "999.282.974-66",
+    "email": "cliente282@example.com",
+    "telefone": "11 912225239",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1417",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000283,
+    "tipo": "PF",
+    "razao_social": "Camila Souza Rocha",
+    "nome_fantasia": "Camila Souza Rocha",
+    "cnpj_cpf": "999.283.981-79",
+    "email": "cliente283@example.com",
+    "telefone": "11 912233158",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1454",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000284,
+    "tipo": "PF",
+    "razao_social": "Mateus Rocha Gomes",
+    "nome_fantasia": "Mateus Rocha Gomes",
+    "cnpj_cpf": "999.284.988-92",
+    "email": "cliente284@example.com",
+    "telefone": "11 912241077",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "1491",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000285,
+    "tipo": "PF",
+    "razao_social": "Camila Araújo Monteiro",
+    "nome_fantasia": "Camila Araújo Monteiro",
+    "cnpj_cpf": "999.285.995-05",
+    "email": "cliente285@example.com",
+    "telefone": "11 912248996",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1528",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000286,
+    "tipo": "PF",
+    "razao_social": "Daniel Santos Monteiro",
+    "nome_fantasia": "Daniel Santos Monteiro",
+    "cnpj_cpf": "999.286.002-18",
+    "email": "cliente286@example.com",
+    "telefone": "11 912256915",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1565",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000287,
+    "tipo": "PF",
+    "razao_social": "Marina Rodrigues Pereira",
+    "nome_fantasia": "Marina Rodrigues Pereira",
+    "cnpj_cpf": "999.287.009-31",
+    "email": "cliente287@example.com",
+    "telefone": "11 912264834",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1602",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000288,
+    "tipo": "PF",
+    "razao_social": "Natália Santos Alves",
+    "nome_fantasia": "Natália Santos Alves",
+    "cnpj_cpf": "999.288.016-44",
+    "email": "cliente288@example.com",
+    "telefone": "11 912272753",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1639",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000289,
+    "tipo": "PF",
+    "razao_social": "Ana Oliveira Oliveira",
+    "nome_fantasia": "Ana Oliveira Oliveira",
+    "cnpj_cpf": "999.289.023-57",
+    "email": "cliente289@example.com",
+    "telefone": "11 912280672",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1676",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000290,
+    "tipo": "PF",
+    "razao_social": "Larissa Martins Nascimento",
+    "nome_fantasia": "Larissa Martins Nascimento",
+    "cnpj_cpf": "999.290.030-70",
+    "email": "cliente290@example.com",
+    "telefone": "11 912288591",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1713",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000291,
+    "tipo": "PF",
+    "razao_social": "Natália Lima Fernandes",
+    "nome_fantasia": "Natália Lima Fernandes",
+    "cnpj_cpf": "999.291.037-83",
+    "email": "cliente291@example.com",
+    "telefone": "11 912296510",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1750",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000292,
+    "tipo": "PF",
+    "razao_social": "Caio Costa Souza",
+    "nome_fantasia": "Caio Costa Souza",
+    "cnpj_cpf": "999.292.044-96",
+    "email": "cliente292@example.com",
+    "telefone": "11 912304429",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1787",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000293,
+    "tipo": "PF",
+    "razao_social": "Mateus Pereira Alves",
+    "nome_fantasia": "Mateus Pereira Alves",
+    "cnpj_cpf": "999.293.051-09",
+    "email": "cliente293@example.com",
+    "telefone": "11 912312348",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "24",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000294,
+    "tipo": "PF",
+    "razao_social": "Paula Rocha Pereira",
+    "nome_fantasia": "Paula Rocha Pereira",
+    "cnpj_cpf": "999.294.058-22",
+    "email": "cliente294@example.com",
+    "telefone": "11 912320267",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "61",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000295,
+    "tipo": "PF",
+    "razao_social": "Daniel Mendes Araújo",
+    "nome_fantasia": "Daniel Mendes Araújo",
+    "cnpj_cpf": "999.295.065-35",
+    "email": "cliente295@example.com",
+    "telefone": "11 912328186",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "98",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000296,
+    "tipo": "PF",
+    "razao_social": "Juliana Pereira Gomes",
+    "nome_fantasia": "Juliana Pereira Gomes",
+    "cnpj_cpf": "999.296.072-48",
+    "email": "cliente296@example.com",
+    "telefone": "11 912336105",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "135",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000297,
+    "tipo": "PF",
+    "razao_social": "Rafael Monteiro Almeida",
+    "nome_fantasia": "Rafael Monteiro Almeida",
+    "cnpj_cpf": "999.297.079-61",
+    "email": "cliente297@example.com",
+    "telefone": "11 912344024",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "172",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000298,
+    "tipo": "PF",
+    "razao_social": "Bruno Pereira Fernandes",
+    "nome_fantasia": "Bruno Pereira Fernandes",
+    "cnpj_cpf": "999.298.086-74",
+    "email": "cliente298@example.com",
+    "telefone": "11 912351943",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "209",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000299,
+    "tipo": "PF",
+    "razao_social": "Mateus Martins Gomes",
+    "nome_fantasia": "Mateus Martins Gomes",
+    "cnpj_cpf": "999.299.093-87",
+    "email": "cliente299@example.com",
+    "telefone": "11 912359862",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "246",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000300,
+    "tipo": "PF",
+    "razao_social": "Débora Alves Pereira",
+    "nome_fantasia": "Débora Alves Pereira",
+    "cnpj_cpf": "999.300.100-00",
+    "email": "cliente300@example.com",
+    "telefone": "11 912367781",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "283",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000301,
+    "tipo": "PF",
+    "razao_social": "Paula Oliveira Silva",
+    "nome_fantasia": "Paula Oliveira Silva",
+    "cnpj_cpf": "999.301.107-13",
+    "email": "cliente301@example.com",
+    "telefone": "11 912375700",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "320",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000302,
+    "tipo": "PF",
+    "razao_social": "Renata Carvalho Pereira",
+    "nome_fantasia": "Renata Carvalho Pereira",
+    "cnpj_cpf": "999.302.114-26",
+    "email": "cliente302@example.com",
+    "telefone": "11 912383619",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "357",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000303,
+    "tipo": "PF",
+    "razao_social": "Isabela Oliveira Pereira",
+    "nome_fantasia": "Isabela Oliveira Pereira",
+    "cnpj_cpf": "999.303.121-39",
+    "email": "cliente303@example.com",
+    "telefone": "11 912391538",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "394",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000304,
+    "tipo": "PF",
+    "razao_social": "Daniel Mendes Nascimento",
+    "nome_fantasia": "Daniel Mendes Nascimento",
+    "cnpj_cpf": "999.304.128-52",
+    "email": "cliente304@example.com",
+    "telefone": "11 912399457",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "431",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000305,
+    "tipo": "PF",
+    "razao_social": "Isabela Gomes Rocha",
+    "nome_fantasia": "Isabela Gomes Rocha",
+    "cnpj_cpf": "999.305.135-65",
+    "email": "cliente305@example.com",
+    "telefone": "11 912407376",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "468",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000306,
+    "tipo": "PF",
+    "razao_social": "Rafael Fernandes Rodrigues",
+    "nome_fantasia": "Rafael Fernandes Rodrigues",
+    "cnpj_cpf": "999.306.142-78",
+    "email": "cliente306@example.com",
+    "telefone": "11 912415295",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "505",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000307,
+    "tipo": "PF",
+    "razao_social": "Débora Oliveira Carvalho",
+    "nome_fantasia": "Débora Oliveira Carvalho",
+    "cnpj_cpf": "999.307.149-91",
+    "email": "cliente307@example.com",
+    "telefone": "11 912423214",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "542",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000308,
+    "tipo": "PF",
+    "razao_social": "Rafael Rocha Rocha",
+    "nome_fantasia": "Rafael Rocha Rocha",
+    "cnpj_cpf": "999.308.156-04",
+    "email": "cliente308@example.com",
+    "telefone": "11 912431133",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "579",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000309,
+    "tipo": "PF",
+    "razao_social": "Larissa Rodrigues Santos",
+    "nome_fantasia": "Larissa Rodrigues Santos",
+    "cnpj_cpf": "999.309.163-17",
+    "email": "cliente309@example.com",
+    "telefone": "11 912439052",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "616",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000310,
+    "tipo": "PF",
+    "razao_social": "Ana Costa Fernandes",
+    "nome_fantasia": "Ana Costa Fernandes",
+    "cnpj_cpf": "999.310.170-30",
+    "email": "cliente310@example.com",
+    "telefone": "11 912446971",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "653",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000311,
+    "tipo": "PF",
+    "razao_social": "Carolina Carvalho Araújo",
+    "nome_fantasia": "Carolina Carvalho Araújo",
+    "cnpj_cpf": "999.311.177-43",
+    "email": "cliente311@example.com",
+    "telefone": "11 912454890",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "690",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000312,
+    "tipo": "PF",
+    "razao_social": "Mateus Almeida Mendes",
+    "nome_fantasia": "Mateus Almeida Mendes",
+    "cnpj_cpf": "999.312.184-56",
+    "email": "cliente312@example.com",
+    "telefone": "11 912462809",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "727",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000313,
+    "tipo": "PF",
+    "razao_social": "Thiago Ribeiro Araújo",
+    "nome_fantasia": "Thiago Ribeiro Araújo",
+    "cnpj_cpf": "999.313.191-69",
+    "email": "cliente313@example.com",
+    "telefone": "11 912470728",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "764",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000314,
+    "tipo": "PF",
+    "razao_social": "Gabriel Nascimento Gomes",
+    "nome_fantasia": "Gabriel Nascimento Gomes",
+    "cnpj_cpf": "999.314.198-82",
+    "email": "cliente314@example.com",
+    "telefone": "11 912478647",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "801",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  },
+  {
+    "codigo_cliente": 4017000315,
+    "tipo": "PF",
+    "razao_social": "Bianca Rocha Lima",
+    "nome_fantasia": "Bianca Rocha Lima",
+    "cnpj_cpf": "999.315.205-95",
+    "email": "cliente315@example.com",
+    "telefone": "11 912486566",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "838",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000316,
+    "tipo": "PF",
+    "razao_social": "Fernanda Fernandes Lima",
+    "nome_fantasia": "Fernanda Fernandes Lima",
+    "cnpj_cpf": "999.316.212-08",
+    "email": "cliente316@example.com",
+    "telefone": "11 912494485",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "875",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000317,
+    "tipo": "PF",
+    "razao_social": "Luiza Silva Rocha",
+    "nome_fantasia": "Luiza Silva Rocha",
+    "cnpj_cpf": "999.317.219-21",
+    "email": "cliente317@example.com",
+    "telefone": "11 912502404",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "912",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000318,
+    "tipo": "PF",
+    "razao_social": "Bianca Rocha Gomes",
+    "nome_fantasia": "Bianca Rocha Gomes",
+    "cnpj_cpf": "999.318.226-34",
+    "email": "cliente318@example.com",
+    "telefone": "11 912510323",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "949",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000319,
+    "tipo": "PF",
+    "razao_social": "Débora Ribeiro Souza",
+    "nome_fantasia": "Débora Ribeiro Souza",
+    "cnpj_cpf": "999.319.233-47",
+    "email": "cliente319@example.com",
+    "telefone": "11 912518242",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "986",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000320,
+    "tipo": "PF",
+    "razao_social": "Gabriela Souza Araújo",
+    "nome_fantasia": "Gabriela Souza Araújo",
+    "cnpj_cpf": "999.320.240-60",
+    "email": "cliente320@example.com",
+    "telefone": "11 912526161",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1023",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000321,
+    "tipo": "PF",
+    "razao_social": "Caio Lima Silva",
+    "nome_fantasia": "Caio Lima Silva",
+    "cnpj_cpf": "999.321.247-73",
+    "email": "cliente321@example.com",
+    "telefone": "11 912534080",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1060",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000322,
+    "tipo": "PF",
+    "razao_social": "Isabela Costa Souza",
+    "nome_fantasia": "Isabela Costa Souza",
+    "cnpj_cpf": "999.322.254-86",
+    "email": "cliente322@example.com",
+    "telefone": "11 912541999",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1097",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000323,
+    "tipo": "PF",
+    "razao_social": "Paula Oliveira Costa",
+    "nome_fantasia": "Paula Oliveira Costa",
+    "cnpj_cpf": "999.323.261-99",
+    "email": "cliente323@example.com",
+    "telefone": "11 912549918",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1134",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000324,
+    "tipo": "PF",
+    "razao_social": "Patrícia Souza Rodrigues",
+    "nome_fantasia": "Patrícia Souza Rodrigues",
+    "cnpj_cpf": "999.324.268-12",
+    "email": "cliente324@example.com",
+    "telefone": "11 912557837",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "1171",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000325,
+    "tipo": "PF",
+    "razao_social": "Ana Silva Santos",
+    "nome_fantasia": "Ana Silva Santos",
+    "cnpj_cpf": "999.325.275-25",
+    "email": "cliente325@example.com",
+    "telefone": "11 912565756",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1208",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000326,
+    "tipo": "PF",
+    "razao_social": "Juliana Carvalho Martins",
+    "nome_fantasia": "Juliana Carvalho Martins",
+    "cnpj_cpf": "999.326.282-38",
+    "email": "cliente326@example.com",
+    "telefone": "11 912573675",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "1245",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000327,
+    "tipo": "PF",
+    "razao_social": "Renata Rocha Mendes",
+    "nome_fantasia": "Renata Rocha Mendes",
+    "cnpj_cpf": "999.327.289-51",
+    "email": "cliente327@example.com",
+    "telefone": "11 912581594",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1282",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000328,
+    "tipo": "PF",
+    "razao_social": "Paula Santos Oliveira",
+    "nome_fantasia": "Paula Santos Oliveira",
+    "cnpj_cpf": "999.328.296-64",
+    "email": "cliente328@example.com",
+    "telefone": "11 912589513",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "1319",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000329,
+    "tipo": "PF",
+    "razao_social": "Larissa Nascimento Gomes",
+    "nome_fantasia": "Larissa Nascimento Gomes",
+    "cnpj_cpf": "999.329.303-77",
+    "email": "cliente329@example.com",
+    "telefone": "11 912597432",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1356",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017000330,
+    "tipo": "PF",
+    "razao_social": "Bruno Mendes Souza",
+    "nome_fantasia": "Bruno Mendes Souza",
+    "cnpj_cpf": "999.330.310-90",
+    "email": "cliente330@example.com",
+    "telefone": "11 912605351",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "1393",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017000331,
+    "tipo": "PF",
+    "razao_social": "Larissa Souza Silva",
+    "nome_fantasia": "Larissa Souza Silva",
+    "cnpj_cpf": "999.331.317-03",
+    "email": "cliente331@example.com",
+    "telefone": "11 912613270",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "1430",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017000332,
+    "tipo": "PF",
+    "razao_social": "Lucas Nascimento Monteiro",
+    "nome_fantasia": "Lucas Nascimento Monteiro",
+    "cnpj_cpf": "999.332.324-16",
+    "email": "cliente332@example.com",
+    "telefone": "11 912621189",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1467",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "40020-000",
+      "cidade": "Salvador",
+      "uf": "BA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000333,
+    "tipo": "PF",
+    "razao_social": "Bruno Costa Nascimento",
+    "nome_fantasia": "Bruno Costa Nascimento",
+    "cnpj_cpf": "999.333.331-29",
+    "email": "cliente333@example.com",
+    "telefone": "11 912629108",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1504",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000334,
+    "tipo": "PF",
+    "razao_social": "Gabriela Santos Ribeiro",
+    "nome_fantasia": "Gabriela Santos Ribeiro",
+    "cnpj_cpf": "999.334.338-42",
+    "email": "cliente334@example.com",
+    "telefone": "11 912637027",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1541",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000335,
+    "tipo": "PF",
+    "razao_social": "Letícia Pereira Fernandes",
+    "nome_fantasia": "Letícia Pereira Fernandes",
+    "cnpj_cpf": "999.335.345-55",
+    "email": "cliente335@example.com",
+    "telefone": "11 912644946",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "1578",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000336,
+    "tipo": "PF",
+    "razao_social": "Juliana Silva Araújo",
+    "nome_fantasia": "Juliana Silva Araújo",
+    "cnpj_cpf": "999.336.352-68",
+    "email": "cliente336@example.com",
+    "telefone": "11 912652865",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1615",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000337,
+    "tipo": "PF",
+    "razao_social": "Bruno Rodrigues Fernandes",
+    "nome_fantasia": "Bruno Rodrigues Fernandes",
+    "cnpj_cpf": "999.337.359-81",
+    "email": "cliente337@example.com",
+    "telefone": "11 912660784",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1652",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000338,
+    "tipo": "PF",
+    "razao_social": "Marina Monteiro Nascimento",
+    "nome_fantasia": "Marina Monteiro Nascimento",
+    "cnpj_cpf": "999.338.366-94",
+    "email": "cliente338@example.com",
+    "telefone": "11 912668703",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1689",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017000339,
+    "tipo": "PF",
+    "razao_social": "Camila Carvalho Almeida",
+    "nome_fantasia": "Camila Carvalho Almeida",
+    "cnpj_cpf": "999.339.373-07",
+    "email": "cliente339@example.com",
+    "telefone": "11 912676622",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "1726",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000340,
+    "tipo": "PF",
+    "razao_social": "Carolina Rodrigues Monteiro",
+    "nome_fantasia": "Carolina Rodrigues Monteiro",
+    "cnpj_cpf": "999.340.380-20",
+    "email": "cliente340@example.com",
+    "telefone": "11 912684541",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "1763",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000341,
+    "tipo": "PF",
+    "razao_social": "Thiago Araújo Mendes",
+    "nome_fantasia": "Thiago Araújo Mendes",
+    "cnpj_cpf": "999.341.387-33",
+    "email": "cliente341@example.com",
+    "telefone": "11 912692460",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "1800",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000342,
+    "tipo": "PF",
+    "razao_social": "Isabela Almeida Rodrigues",
+    "nome_fantasia": "Isabela Almeida Rodrigues",
+    "cnpj_cpf": "999.342.394-46",
+    "email": "cliente342@example.com",
+    "telefone": "11 912700379",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "37",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000343,
+    "tipo": "PF",
+    "razao_social": "Daniel Monteiro Martins",
+    "nome_fantasia": "Daniel Monteiro Martins",
+    "cnpj_cpf": "999.343.401-59",
+    "email": "cliente343@example.com",
+    "telefone": "11 912708298",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "74",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000344,
+    "tipo": "PF",
+    "razao_social": "Bruno Gomes Carvalho",
+    "nome_fantasia": "Bruno Gomes Carvalho",
+    "cnpj_cpf": "999.344.408-72",
+    "email": "cliente344@example.com",
+    "telefone": "11 912716217",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "111",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000345,
+    "tipo": "PF",
+    "razao_social": "Amanda Costa Carvalho",
+    "nome_fantasia": "Amanda Costa Carvalho",
+    "cnpj_cpf": "999.345.415-85",
+    "email": "cliente345@example.com",
+    "telefone": "11 912724136",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "148",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000346,
+    "tipo": "PF",
+    "razao_social": "Juliana Mendes Lima",
+    "nome_fantasia": "Juliana Mendes Lima",
+    "cnpj_cpf": "999.346.422-98",
+    "email": "cliente346@example.com",
+    "telefone": "11 912732055",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "185",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000347,
+    "tipo": "PF",
+    "razao_social": "Gabriela Mendes Almeida",
+    "nome_fantasia": "Gabriela Mendes Almeida",
+    "cnpj_cpf": "999.347.429-11",
+    "email": "cliente347@example.com",
+    "telefone": "11 912739974",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "222",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000348,
+    "tipo": "PF",
+    "razao_social": "Amanda Monteiro Araújo",
+    "nome_fantasia": "Amanda Monteiro Araújo",
+    "cnpj_cpf": "999.348.436-24",
+    "email": "cliente348@example.com",
+    "telefone": "11 912747893",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "259",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "80010-000",
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  },
+  {
+    "codigo_cliente": 4017000349,
+    "tipo": "PF",
+    "razao_social": "Felipe Fernandes Fernandes",
+    "nome_fantasia": "Felipe Fernandes Fernandes",
+    "cnpj_cpf": "999.349.443-37",
+    "email": "cliente349@example.com",
+    "telefone": "11 912755812",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "296",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000350,
+    "tipo": "PF",
+    "razao_social": "Bruno Lima Monteiro",
+    "nome_fantasia": "Bruno Lima Monteiro",
+    "cnpj_cpf": "999.350.450-50",
+    "email": "cliente350@example.com",
+    "telefone": "11 912763731",
+    "endereco": {
+      "logradouro": "Rua Bela Vista",
+      "numero": "333",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "70040-010",
+      "cidade": "Brasília",
+      "uf": "DF"
+    }
+  },
+  {
+    "codigo_cliente": 4017000351,
+    "tipo": "PF",
+    "razao_social": "Letícia Almeida Monteiro",
+    "nome_fantasia": "Letícia Almeida Monteiro",
+    "cnpj_cpf": "999.351.457-63",
+    "email": "cliente351@example.com",
+    "telefone": "11 912771650",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "370",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "24020-125",
+      "cidade": "Niterói",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000352,
+    "tipo": "PF",
+    "razao_social": "Ana Oliveira Ribeiro",
+    "nome_fantasia": "Ana Oliveira Ribeiro",
+    "cnpj_cpf": "999.352.464-76",
+    "email": "cliente352@example.com",
+    "telefone": "11 912779569",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "407",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "11010-020",
+      "cidade": "Santos",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000353,
+    "tipo": "PF",
+    "razao_social": "Larissa Oliveira Alves",
+    "nome_fantasia": "Larissa Oliveira Alves",
+    "cnpj_cpf": "999.353.471-89",
+    "email": "cliente353@example.com",
+    "telefone": "11 912787488",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "444",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017000354,
+    "tipo": "PF",
+    "razao_social": "Paula Araújo Alves",
+    "nome_fantasia": "Paula Araújo Alves",
+    "cnpj_cpf": "999.354.478-02",
+    "email": "cliente354@example.com",
+    "telefone": "11 912795407",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "481",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000355,
+    "tipo": "PF",
+    "razao_social": "Daniel Rodrigues Monteiro",
+    "nome_fantasia": "Daniel Rodrigues Monteiro",
+    "cnpj_cpf": "999.355.485-15",
+    "email": "cliente355@example.com",
+    "telefone": "11 912803326",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "518",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017000356,
+    "tipo": "PF",
+    "razao_social": "Beatriz Rocha Nascimento",
+    "nome_fantasia": "Beatriz Rocha Nascimento",
+    "cnpj_cpf": "999.356.492-28",
+    "email": "cliente356@example.com",
+    "telefone": "11 912811245",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "555",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017000357,
+    "tipo": "PF",
+    "razao_social": "Camila Mendes Martins",
+    "nome_fantasia": "Camila Mendes Martins",
+    "cnpj_cpf": "999.357.499-41",
+    "email": "cliente357@example.com",
+    "telefone": "11 912819164",
+    "endereco": {
+      "logradouro": "Rua Primavera",
+      "numero": "592",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017000358,
+    "tipo": "PF",
+    "razao_social": "Isabela Almeida Alves",
+    "nome_fantasia": "Isabela Almeida Alves",
+    "cnpj_cpf": "999.358.506-54",
+    "email": "cliente358@example.com",
+    "telefone": "11 912827083",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "629",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017000359,
+    "tipo": "PF",
+    "razao_social": "Rafael Monteiro Souza",
+    "nome_fantasia": "Rafael Monteiro Souza",
+    "cnpj_cpf": "999.359.513-67",
+    "email": "cliente359@example.com",
+    "telefone": "11 912835002",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "666",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "66010-000",
+      "cidade": "Belém",
+      "uf": "PA"
+    }
+  },
+  {
+    "codigo_cliente": 4017000360,
+    "tipo": "PF",
+    "razao_social": "Daniel Almeida Ribeiro",
+    "nome_fantasia": "Daniel Almeida Ribeiro",
+    "cnpj_cpf": "999.360.520-80",
+    "email": "cliente360@example.com",
+    "telefone": "11 912842921",
+    "endereco": {
+      "logradouro": "Alameda Santos",
+      "numero": "703",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017900001,
+    "tipo": "PJ",
+    "razao_social": "Me.Beauty LTDA",
+    "nome_fantasia": "Me.Beauty",
+    "cnpj_cpf": "99.700.700/0001-00",
+    "canal_b2b": "PERFUMARIA",
+    "email": "financeiro.1@example.com",
+    "telefone": "11 31000000",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "100",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "01310-100",
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017900002,
+    "tipo": "PJ",
+    "razao_social": "Mundo da Beleza LTDA",
+    "nome_fantasia": "Mundo da Beleza",
+    "cnpj_cpf": "99.701.711/0001-17",
+    "canal_b2b": "PERFUMARIA",
+    "email": "financeiro.2@example.com",
+    "telefone": "11 31000773",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "141",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "14010-010",
+      "cidade": "Ribeirão Preto",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017900003,
+    "tipo": "PJ",
+    "razao_social": "Mel Cosméticos LTDA",
+    "nome_fantasia": "Mel Cosméticos",
+    "cnpj_cpf": "99.702.722/0001-34",
+    "canal_b2b": "PERFUMARIA",
+    "email": "financeiro.3@example.com",
+    "telefone": "11 31001546",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "182",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "30130-110",
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017900004,
+    "tipo": "PJ",
+    "razao_social": "Bonny Cosméticos LTDA",
+    "nome_fantasia": "Bonny Cosméticos",
+    "cnpj_cpf": "99.703.733/0001-51",
+    "canal_b2b": "PERFUMARIA",
+    "email": "financeiro.4@example.com",
+    "telefone": "11 31002319",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "223",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "88010-400",
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  },
+  {
+    "codigo_cliente": 4017900005,
+    "tipo": "PJ",
+    "razao_social": "ROMS LTDA",
+    "nome_fantasia": "ROMS",
+    "cnpj_cpf": "99.704.744/0001-68",
+    "canal_b2b": "SALAO",
+    "email": "financeiro.5@example.com",
+    "telefone": "11 31003092",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "264",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "50030-230",
+      "cidade": "Recife",
+      "uf": "PE"
+    }
+  },
+  {
+    "codigo_cliente": 4017900006,
+    "tipo": "PJ",
+    "razao_social": "Beauty K LTDA",
+    "nome_fantasia": "Beauty K",
+    "cnpj_cpf": "99.705.755/0001-85",
+    "canal_b2b": "SALAO",
+    "email": "financeiro.6@example.com",
+    "telefone": "11 31003865",
+    "endereco": {
+      "logradouro": "Rua das Palmeiras",
+      "numero": "305",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "29010-120",
+      "cidade": "Vitória",
+      "uf": "ES"
+    }
+  },
+  {
+    "codigo_cliente": 4017900007,
+    "tipo": "PJ",
+    "razao_social": "Stylish Hair LTDA",
+    "nome_fantasia": "Stylish Hair",
+    "cnpj_cpf": "99.706.766/0001-02",
+    "canal_b2b": "SALAO",
+    "email": "financeiro.7@example.com",
+    "telefone": "11 31004638",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "346",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "69005-040",
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  },
+  {
+    "codigo_cliente": 4017900008,
+    "tipo": "PJ",
+    "razao_social": "Charmosa Cosméticos LTDA",
+    "nome_fantasia": "Charmosa Cosméticos",
+    "cnpj_cpf": "99.707.777/0001-19",
+    "canal_b2b": "DISTRIBUIDOR",
+    "email": "financeiro.8@example.com",
+    "telefone": "11 31005411",
+    "endereco": {
+      "logradouro": "Avenida Brasil",
+      "numero": "387",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "13010-111",
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  },
+  {
+    "codigo_cliente": 4017900009,
+    "tipo": "PJ",
+    "razao_social": "FORD Distribuidora LTDA",
+    "nome_fantasia": "FORD Distribuidora",
+    "cnpj_cpf": "99.708.788/0001-36",
+    "canal_b2b": "DISTRIBUIDOR",
+    "email": "financeiro.9@example.com",
+    "telefone": "11 31006184",
+    "endereco": {
+      "logradouro": "Rua Aurora",
+      "numero": "428",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "20040-020",
+      "cidade": "Rio de Janeiro",
+      "uf": "RJ"
+    }
+  },
+  {
+    "codigo_cliente": 4017900010,
+    "tipo": "PJ",
+    "razao_social": "FOTTS Distribuidora LTDA",
+    "nome_fantasia": "FOTTS Distribuidora",
+    "cnpj_cpf": "99.709.799/0001-53",
+    "canal_b2b": "DISTRIBUIDOR",
+    "email": "financeiro.10@example.com",
+    "telefone": "11 31006957",
+    "endereco": {
+      "logradouro": "Rua das Flores",
+      "numero": "469",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "38400-100",
+      "cidade": "Uberlândia",
+      "uf": "MG"
+    }
+  },
+  {
+    "codigo_cliente": 4017900011,
+    "tipo": "PJ",
+    "razao_social": "Kenner Varejo LTDA",
+    "nome_fantasia": "Kenner Varejo",
+    "cnpj_cpf": "99.710.810/0001-70",
+    "canal_b2b": "VAREJO",
+    "email": "financeiro.11@example.com",
+    "telefone": "11 31007730",
+    "endereco": {
+      "logradouro": "Avenida Central",
+      "numero": "510",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "90010-150",
+      "cidade": "Porto Alegre",
+      "uf": "RS"
+    }
+  },
+  {
+    "codigo_cliente": 4017900012,
+    "tipo": "PJ",
+    "razao_social": "Biachuello LTDA",
+    "nome_fantasia": "Biachuello",
+    "cnpj_cpf": "99.711.821/0001-87",
+    "canal_b2b": "VAREJO",
+    "email": "financeiro.12@example.com",
+    "telefone": "11 31008503",
+    "endereco": {
+      "logradouro": "Rua do Comércio",
+      "numero": "551",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "74003-010",
+      "cidade": "Goiânia",
+      "uf": "GO"
+    }
+  },
+  {
+    "codigo_cliente": 4017900013,
+    "tipo": "PJ",
+    "razao_social": "F&A Varejo LTDA",
+    "nome_fantasia": "F&A Varejo",
+    "cnpj_cpf": "99.712.832/0001-04",
+    "canal_b2b": "VAREJO",
+    "email": "financeiro.13@example.com",
+    "telefone": "11 31009276",
+    "endereco": {
+      "logradouro": "Rua dos Ipês",
+      "numero": "592",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "60060-170",
+      "cidade": "Fortaleza",
+      "uf": "CE"
+    }
+  },
+  {
+    "codigo_cliente": 4017900014,
+    "tipo": "PJ",
+    "razao_social": "KottaLab LTDA",
+    "nome_fantasia": "KottaLab",
+    "cnpj_cpf": "99.713.843/0001-21",
+    "canal_b2b": "CONSIGNADO",
+    "email": "financeiro.14@example.com",
+    "telefone": "11 31010049",
+    "endereco": {
+      "logradouro": "Rua das Acácias",
+      "numero": "633",
+      "complemento": "",
+      "bairro": "Centro",
+      "cep": "78005-100",
+      "cidade": "Cuiabá",
+      "uf": "MT"
+    }
+  }
+]

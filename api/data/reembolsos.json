@@ -1,0 +1,868 @@
+[
+  {
+    "codigo_reembolso": 4114000001,
+    "codigo_pedido": 4111000001,
+    "data_reembolso": "20/07/2026",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000001,
+        "codigo_produto": 3908000009,
+        "sku": "HAR-005",
+        "quantidade": 1,
+        "valor_reembolso": 194.65
+      },
+      {
+        "codigo_item": 4112000002,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 177.65
+      },
+      {
+        "codigo_item": 4112000003,
+        "codigo_produto": 3908000011,
+        "sku": "HAR-007",
+        "quantidade": 1,
+        "valor_reembolso": 160.65
+      },
+      {
+        "codigo_item": 4112000004,
+        "codigo_produto": 3908000007,
+        "sku": "HAR-003",
+        "quantidade": 1,
+        "valor_reembolso": 160.65
+      }
+    ],
+    "valor_reembolso": 693.6
+  },
+  {
+    "codigo_reembolso": 4114000002,
+    "codigo_pedido": 4111000010,
+    "data_reembolso": "25/08/2026",
+    "tipo": "TOTAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112000025,
+        "codigo_produto": 3908000003,
+        "sku": "SKN-003",
+        "quantidade": 1,
+        "valor_reembolso": 199.0
+      }
+    ],
+    "valor_reembolso": 199.0
+  },
+  {
+    "codigo_reembolso": 4114000003,
+    "codigo_pedido": 4111000020,
+    "data_reembolso": "21/05/2026",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000050,
+        "codigo_produto": 3908000015,
+        "sku": "BDY-004",
+        "quantidade": 2,
+        "valor_reembolso": 423.3
+      }
+    ],
+    "valor_reembolso": 423.3
+  },
+  {
+    "codigo_reembolso": 4114000004,
+    "codigo_pedido": 4111000035,
+    "data_reembolso": "20/03/2026",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000085,
+        "codigo_produto": 3908000001,
+        "sku": "SKN-001",
+        "quantidade": 3,
+        "valor_reembolso": 583.05
+      }
+    ],
+    "valor_reembolso": 583.05
+  },
+  {
+    "codigo_reembolso": 4114000005,
+    "codigo_pedido": 4111000038,
+    "data_reembolso": "21/09/2024",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000091,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 3,
+        "valor_reembolso": 747.0
+      }
+    ],
+    "valor_reembolso": 747.0
+  },
+  {
+    "codigo_reembolso": 4114000006,
+    "codigo_pedido": 4111000062,
+    "data_reembolso": "28/03/2026",
+    "tipo": "PARCIAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000155,
+        "codigo_produto": 3908000005,
+        "sku": "HAR-001",
+        "quantidade": 1,
+        "valor_reembolso": 161.1
+      }
+    ],
+    "valor_reembolso": 161.1
+  },
+  {
+    "codigo_reembolso": 4114000007,
+    "codigo_pedido": 4111000071,
+    "data_reembolso": "29/08/2026",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000188,
+        "codigo_produto": 3908000002,
+        "sku": "SKN-002",
+        "quantidade": 1,
+        "valor_reembolso": 251.1
+      },
+      {
+        "codigo_item": 4112000189,
+        "codigo_produto": 3908000006,
+        "sku": "HAR-002",
+        "quantidade": 3,
+        "valor_reembolso": 510.3
+      }
+    ],
+    "valor_reembolso": 761.4
+  },
+  {
+    "codigo_reembolso": 4114000008,
+    "codigo_pedido": 4111000083,
+    "data_reembolso": "28/01/2024",
+    "tipo": "PARCIAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112000227,
+        "codigo_produto": 3908000011,
+        "sku": "HAR-007",
+        "quantidade": 2,
+        "valor_reembolso": 378.0
+      }
+    ],
+    "valor_reembolso": 378.0
+  },
+  {
+    "codigo_reembolso": 4114000009,
+    "codigo_pedido": 4111000094,
+    "data_reembolso": "02/09/2026",
+    "tipo": "TOTAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112000261,
+        "codigo_produto": 3908000003,
+        "sku": "SKN-003",
+        "quantidade": 1,
+        "valor_reembolso": 169.15
+      },
+      {
+        "codigo_item": 4112000262,
+        "codigo_produto": 3908000010,
+        "sku": "HAR-006",
+        "quantidade": 2,
+        "valor_reembolso": 338.3
+      },
+      {
+        "codigo_item": 4112000263,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 2,
+        "valor_reembolso": 423.3
+      },
+      {
+        "codigo_item": 4112000264,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 3,
+        "valor_reembolso": 532.95
+      }
+    ],
+    "valor_reembolso": 1463.7
+  },
+  {
+    "codigo_reembolso": 4114000010,
+    "codigo_pedido": 4111000153,
+    "data_reembolso": "01/06/2025",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000422,
+        "codigo_produto": 3908000002,
+        "sku": "SKN-002",
+        "quantidade": 1,
+        "valor_reembolso": 237.15
+      }
+    ],
+    "valor_reembolso": 237.15
+  },
+  {
+    "codigo_reembolso": 4114000011,
+    "codigo_pedido": 4111000160,
+    "data_reembolso": "05/03/2025",
+    "tipo": "PARCIAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112000443,
+        "codigo_produto": 3908000006,
+        "sku": "HAR-002",
+        "quantidade": 1,
+        "valor_reembolso": 170.1
+      }
+    ],
+    "valor_reembolso": 170.1
+  },
+  {
+    "codigo_reembolso": 4114000012,
+    "codigo_pedido": 4111000161,
+    "data_reembolso": "20/12/2025",
+    "tipo": "TOTAL",
+    "motivo": "ARREPENDIMENTO",
+    "itens": [
+      {
+        "codigo_item": 4112000445,
+        "codigo_produto": 3908000011,
+        "sku": "HAR-007",
+        "quantidade": 3,
+        "valor_reembolso": 481.95
+      }
+    ],
+    "valor_reembolso": 481.95
+  },
+  {
+    "codigo_reembolso": 4114000013,
+    "codigo_pedido": 4111000166,
+    "data_reembolso": "24/07/2026",
+    "tipo": "TOTAL",
+    "motivo": "ARREPENDIMENTO",
+    "itens": [
+      {
+        "codigo_item": 4112000458,
+        "codigo_produto": 3908000010,
+        "sku": "HAR-006",
+        "quantidade": 3,
+        "valor_reembolso": 537.3
+      }
+    ],
+    "valor_reembolso": 537.3
+  },
+  {
+    "codigo_reembolso": 4114000014,
+    "codigo_pedido": 4111000175,
+    "data_reembolso": "28/10/2025",
+    "tipo": "PARCIAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112000480,
+        "codigo_produto": 3908000011,
+        "sku": "HAR-007",
+        "quantidade": 1,
+        "valor_reembolso": 189.0
+      }
+    ],
+    "valor_reembolso": 189.0
+  },
+  {
+    "codigo_reembolso": 4114000015,
+    "codigo_pedido": 4111000193,
+    "data_reembolso": "27/03/2025",
+    "tipo": "TOTAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112000531,
+        "codigo_produto": 3908000007,
+        "sku": "HAR-003",
+        "quantidade": 1,
+        "valor_reembolso": 151.2
+      },
+      {
+        "codigo_item": 4112000532,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 167.2
+      },
+      {
+        "codigo_item": 4112000533,
+        "codigo_produto": 3908000002,
+        "sku": "SKN-002",
+        "quantidade": 1,
+        "valor_reembolso": 223.2
+      },
+      {
+        "codigo_item": 4112000534,
+        "codigo_produto": 3908000015,
+        "sku": "BDY-004",
+        "quantidade": 3,
+        "valor_reembolso": 597.6
+      }
+    ],
+    "valor_reembolso": 1139.2
+  },
+  {
+    "codigo_reembolso": 4114000016,
+    "codigo_pedido": 4111000203,
+    "data_reembolso": "24/03/2025",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000560,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 3,
+        "valor_reembolso": 672.3
+      }
+    ],
+    "valor_reembolso": 672.3
+  },
+  {
+    "codigo_reembolso": 4114000017,
+    "codigo_pedido": 4111000208,
+    "data_reembolso": "22/05/2025",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000572,
+        "codigo_produto": 3908000010,
+        "sku": "HAR-006",
+        "quantidade": 1,
+        "valor_reembolso": 199.0
+      }
+    ],
+    "valor_reembolso": 199.0
+  },
+  {
+    "codigo_reembolso": 4114000018,
+    "codigo_pedido": 4111000216,
+    "data_reembolso": "05/07/2026",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000589,
+        "codigo_produto": 3908000012,
+        "sku": "BDY-001",
+        "quantidade": 1,
+        "valor_reembolso": 219.0
+      },
+      {
+        "codigo_item": 4112000590,
+        "codigo_produto": 3908000003,
+        "sku": "SKN-003",
+        "quantidade": 1,
+        "valor_reembolso": 199.0
+      },
+      {
+        "codigo_item": 4112000591,
+        "codigo_produto": 3908000007,
+        "sku": "HAR-003",
+        "quantidade": 1,
+        "valor_reembolso": 189.0
+      },
+      {
+        "codigo_item": 4112000592,
+        "codigo_produto": 3908000002,
+        "sku": "SKN-002",
+        "quantidade": 1,
+        "valor_reembolso": 279.0
+      }
+    ],
+    "valor_reembolso": 886.0
+  },
+  {
+    "codigo_reembolso": 4114000019,
+    "codigo_pedido": 4111000226,
+    "data_reembolso": "30/11/2025",
+    "tipo": "PARCIAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112000617,
+        "codigo_produto": 3908000004,
+        "sku": "SKN-004",
+        "quantidade": 2,
+        "valor_reembolso": 394.2
+      }
+    ],
+    "valor_reembolso": 394.2
+  },
+  {
+    "codigo_reembolso": 4114000020,
+    "codigo_pedido": 4111000236,
+    "data_reembolso": "02/09/2025",
+    "tipo": "TOTAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112000641,
+        "codigo_produto": 3908000005,
+        "sku": "HAR-001",
+        "quantidade": 1,
+        "valor_reembolso": 170.05
+      },
+      {
+        "codigo_item": 4112000642,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 198.55
+      },
+      {
+        "codigo_item": 4112000643,
+        "codigo_produto": 3908000006,
+        "sku": "HAR-002",
+        "quantidade": 2,
+        "valor_reembolso": 359.1
+      }
+    ],
+    "valor_reembolso": 727.7
+  },
+  {
+    "codigo_reembolso": 4114000021,
+    "codigo_pedido": 4111000259,
+    "data_reembolso": "22/09/2025",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000702,
+        "codigo_produto": 3908000002,
+        "sku": "SKN-002",
+        "quantidade": 1,
+        "valor_reembolso": 237.15
+      }
+    ],
+    "valor_reembolso": 237.15
+  },
+  {
+    "codigo_reembolso": 4114000022,
+    "codigo_pedido": 4111000264,
+    "data_reembolso": "28/07/2026",
+    "tipo": "TOTAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112000711,
+        "codigo_produto": 3908000014,
+        "sku": "BDY-003",
+        "quantidade": 2,
+        "valor_reembolso": 458.0
+      },
+      {
+        "codigo_item": 4112000712,
+        "codigo_produto": 3908000011,
+        "sku": "HAR-007",
+        "quantidade": 3,
+        "valor_reembolso": 567.0
+      },
+      {
+        "codigo_item": 4112000713,
+        "codigo_produto": 3908000009,
+        "sku": "HAR-005",
+        "quantidade": 1,
+        "valor_reembolso": 229.0
+      }
+    ],
+    "valor_reembolso": 1254.0
+  },
+  {
+    "codigo_reembolso": 4114000023,
+    "codigo_pedido": 4111000276,
+    "data_reembolso": "14/02/2026",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000747,
+        "codigo_produto": 3908000013,
+        "sku": "BDY-002",
+        "quantidade": 3,
+        "valor_reembolso": 537.3
+      }
+    ],
+    "valor_reembolso": 537.3
+  },
+  {
+    "codigo_reembolso": 4114000024,
+    "codigo_pedido": 4111000282,
+    "data_reembolso": "18/07/2026",
+    "tipo": "PARCIAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112000763,
+        "codigo_produto": 3908000007,
+        "sku": "HAR-003",
+        "quantidade": 3,
+        "valor_reembolso": 453.6
+      }
+    ],
+    "valor_reembolso": 453.6
+  },
+  {
+    "codigo_reembolso": 4114000025,
+    "codigo_pedido": 4111000283,
+    "data_reembolso": "15/04/2026",
+    "tipo": "PARCIAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112000768,
+        "codigo_produto": 3908000005,
+        "sku": "HAR-001",
+        "quantidade": 1,
+        "valor_reembolso": 170.05
+      }
+    ],
+    "valor_reembolso": 170.05
+  },
+  {
+    "codigo_reembolso": 4114000026,
+    "codigo_pedido": 4111000290,
+    "data_reembolso": "15/03/2024",
+    "tipo": "TOTAL",
+    "motivo": "PRODUTO_INCORRETO",
+    "itens": [
+      {
+        "codigo_item": 4112000785,
+        "codigo_produto": 3908000009,
+        "sku": "HAR-005",
+        "quantidade": 3,
+        "valor_reembolso": 618.3
+      }
+    ],
+    "valor_reembolso": 618.3
+  },
+  {
+    "codigo_reembolso": 4114000027,
+    "codigo_pedido": 4111000328,
+    "data_reembolso": "12/02/2024",
+    "tipo": "TOTAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112000879,
+        "codigo_produto": 3908000012,
+        "sku": "BDY-001",
+        "quantidade": 2,
+        "valor_reembolso": 284.7
+      },
+      {
+        "codigo_item": 4112000880,
+        "codigo_produto": 3908000007,
+        "sku": "HAR-003",
+        "quantidade": 1,
+        "valor_reembolso": 122.85
+      },
+      {
+        "codigo_item": 4112000881,
+        "codigo_produto": 3908000009,
+        "sku": "HAR-005",
+        "quantidade": 3,
+        "valor_reembolso": 446.55
+      }
+    ],
+    "valor_reembolso": 854.1
+  },
+  {
+    "codigo_reembolso": 4114000028,
+    "codigo_pedido": 4111000348,
+    "data_reembolso": "22/07/2025",
+    "tipo": "TOTAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112000935,
+        "codigo_produto": 3908000003,
+        "sku": "SKN-003",
+        "quantidade": 1,
+        "valor_reembolso": 189.05
+      }
+    ],
+    "valor_reembolso": 189.05
+  },
+  {
+    "codigo_reembolso": 4114000029,
+    "codigo_pedido": 4111000353,
+    "data_reembolso": "09/09/2025",
+    "tipo": "PARCIAL",
+    "motivo": "ARREPENDIMENTO",
+    "itens": [
+      {
+        "codigo_item": 4112000953,
+        "codigo_produto": 3908000009,
+        "sku": "HAR-005",
+        "quantidade": 1,
+        "valor_reembolso": 206.1
+      }
+    ],
+    "valor_reembolso": 206.1
+  },
+  {
+    "codigo_reembolso": 4114000030,
+    "codigo_pedido": 4111000363,
+    "data_reembolso": "24/04/2026",
+    "tipo": "PARCIAL",
+    "motivo": "ARREPENDIMENTO",
+    "itens": [
+      {
+        "codigo_item": 4112000981,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 135.85
+      }
+    ],
+    "valor_reembolso": 135.85
+  },
+  {
+    "codigo_reembolso": 4114000031,
+    "codigo_pedido": 4111000373,
+    "data_reembolso": "26/10/2025",
+    "tipo": "PARCIAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112001005,
+        "codigo_produto": 3908000013,
+        "sku": "BDY-002",
+        "quantidade": 1,
+        "valor_reembolso": 199.0
+      }
+    ],
+    "valor_reembolso": 199.0
+  },
+  {
+    "codigo_reembolso": 4114000032,
+    "codigo_pedido": 4111000377,
+    "data_reembolso": "13/12/2024",
+    "tipo": "PARCIAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112001016,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 198.55
+      }
+    ],
+    "valor_reembolso": 198.55
+  },
+  {
+    "codigo_reembolso": 4114000033,
+    "codigo_pedido": 4111000404,
+    "data_reembolso": "17/04/2026",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112001078,
+        "codigo_produto": 3908000009,
+        "sku": "HAR-005",
+        "quantidade": 3,
+        "valor_reembolso": 687.0
+      },
+      {
+        "codigo_item": 4112001079,
+        "codigo_produto": 3908000014,
+        "sku": "BDY-003",
+        "quantidade": 3,
+        "valor_reembolso": 687.0
+      },
+      {
+        "codigo_item": 4112001080,
+        "codigo_produto": 3908000005,
+        "sku": "HAR-001",
+        "quantidade": 1,
+        "valor_reembolso": 179.0
+      }
+    ],
+    "valor_reembolso": 1553.0
+  },
+  {
+    "codigo_reembolso": 4114000034,
+    "codigo_pedido": 4111000493,
+    "data_reembolso": "16/02/2026",
+    "tipo": "TOTAL",
+    "motivo": "ARREPENDIMENTO",
+    "itens": [
+      {
+        "codigo_item": 4112001325,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 3,
+        "valor_reembolso": 672.3
+      }
+    ],
+    "valor_reembolso": 672.3
+  },
+  {
+    "codigo_reembolso": 4114000035,
+    "codigo_pedido": 4111000509,
+    "data_reembolso": "25/09/2026",
+    "tipo": "PARCIAL",
+    "motivo": "PROBLEMA_PRODUTO",
+    "itens": [
+      {
+        "codigo_item": 4112001367,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 6,
+        "valor_reembolso": 968.1
+      }
+    ],
+    "valor_reembolso": 968.1
+  },
+  {
+    "codigo_reembolso": 4114000036,
+    "codigo_pedido": 4111000511,
+    "data_reembolso": "22/10/2024",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112001373,
+        "codigo_produto": 3908000004,
+        "sku": "SKN-004",
+        "quantidade": 6,
+        "valor_reembolso": 946.08
+      },
+      {
+        "codigo_item": 4112001374,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 150.48
+      },
+      {
+        "codigo_item": 4112001375,
+        "codigo_produto": 3908000015,
+        "sku": "BDY-004",
+        "quantidade": 4,
+        "valor_reembolso": 717.12
+      },
+      {
+        "codigo_item": 4112001376,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 8,
+        "valor_reembolso": 1434.24
+      }
+    ],
+    "valor_reembolso": 3247.92
+  },
+  {
+    "codigo_reembolso": 4114000037,
+    "codigo_pedido": 4111000533,
+    "data_reembolso": "23/11/2024",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112001430,
+        "codigo_produto": 3908000013,
+        "sku": "BDY-002",
+        "quantidade": 3,
+        "valor_reembolso": 429.84
+      },
+      {
+        "codigo_item": 4112001431,
+        "codigo_produto": 3908000011,
+        "sku": "HAR-007",
+        "quantidade": 1,
+        "valor_reembolso": 136.08
+      },
+      {
+        "codigo_item": 4112001432,
+        "codigo_produto": 3908000010,
+        "sku": "HAR-006",
+        "quantidade": 2,
+        "valor_reembolso": 286.56
+      },
+      {
+        "codigo_item": 4112001433,
+        "codigo_produto": 3908000016,
+        "sku": "BDY-005",
+        "quantidade": 1,
+        "valor_reembolso": 150.48
+      }
+    ],
+    "valor_reembolso": 1002.96
+  },
+  {
+    "codigo_reembolso": 4114000038,
+    "codigo_pedido": 4111000540,
+    "data_reembolso": "01/12/2024",
+    "tipo": "TOTAL",
+    "motivo": "EXTRAVIO",
+    "itens": [
+      {
+        "codigo_item": 4112001449,
+        "codigo_produto": 3908000008,
+        "sku": "HAR-004",
+        "quantidade": 1,
+        "valor_reembolso": 179.28
+      },
+      {
+        "codigo_item": 4112001450,
+        "codigo_produto": 3908000010,
+        "sku": "HAR-006",
+        "quantidade": 1,
+        "valor_reembolso": 143.28
+      },
+      {
+        "codigo_item": 4112001451,
+        "codigo_produto": 3908000007,
+        "sku": "HAR-003",
+        "quantidade": 1,
+        "valor_reembolso": 136.08
+      }
+    ],
+    "valor_reembolso": 458.64
+  },
+  {
+    "codigo_reembolso": 4114000039,
+    "codigo_pedido": 4111000614,
+    "data_reembolso": "25/05/2026",
+    "tipo": "TOTAL",
+    "motivo": "AVARIA_TRANSPORTE",
+    "itens": [
+      {
+        "codigo_item": 4112001618,
+        "codigo_produto": 3908000003,
+        "sku": "SKN-003",
+        "quantidade": 1,
+        "valor_reembolso": 117.01
+      }
+    ],
+    "valor_reembolso": 117.01
+  }
+]
